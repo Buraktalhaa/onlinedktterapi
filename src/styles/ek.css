@@ -1,0 +1,69 @@
+/* Tasarım paketinden sonra eklenen parçalar: alan kartları, alt sayfa başlığı,
+   alan detay sayfası, ön görüşme çağrısı. Aynı token'lar ve aynı dil. */
+
+/* ── alan kartları ── */
+.fs-alanlar { display: grid; gap: 20px; }
+@media (min-width: 640px) { .fs-alanlar { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1100px) { .fs-alanlar { grid-template-columns: repeat(3, 1fr); } }
+.fs-alan { display: grid; }
+.fs .fs-alan__link { display: grid; grid-template-rows: auto 1fr; background: var(--kart); border: 1px solid var(--cizgi); border-radius: var(--r-2); overflow: hidden; color: var(--murekkep); text-decoration: none; transition: border-color 150ms ease, transform 200ms ease; }
+.fs .fs-alan__link:hover { border-color: var(--murekkep); color: var(--murekkep); transform: translateY(-3px); }
+.fs-alan__body { display: grid; grid-template-rows: auto auto 1fr auto auto; gap: 8px; padding: 18px 20px 20px; }
+.fs-alan .fs-p { font-size: 16px; line-height: 24px; }
+.fs-alan .fs-area__who { margin-top: 4px; }
+.fs-alan__git { display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 15px; line-height: 20px; font-weight: 700; color: var(--nar); }
+.fs-alan__git .fs-ico { width: 16px; height: 16px; stroke-width: 2.2; transition: transform 150ms ease; }
+.fs-alan__link:hover .fs-alan__git { color: var(--nar-koyu); }
+.fs-alan__link:hover .fs-alan__git .fs-ico { transform: translateX(3px); }
+
+.fs-alan-cizim { display: grid; place-items: center; aspect-ratio: 16 / 10; border-bottom: 1px solid var(--cizgi); }
+.fs-alan-cizim svg { display: block; width: 100%; height: 100%; }
+.fs-alan-cizim text { font-family: var(--font-serif); fill: var(--murekkep); }
+.fs-alan-cizim--buyuk { border: 1px solid var(--cizgi); border-radius: var(--r-2); }
+
+.fs-tumu { font-size: 16px; line-height: 24px; font-weight: 700; }
+
+/* ── alt sayfa başlığı ── */
+.fs-sayfa-basi { padding: var(--s-5) 0 var(--s-7); }
+.fs-sayfa-basi__grid { display: grid; gap: var(--s-6); }
+.fs-sayfa-basi__text { display: grid; gap: var(--s-4); align-content: start; }
+.fs-sayfa-basi .fs-kicker::after { display: none; }
+.fs-sayfa-basi .fs-display { font-size: 36px; line-height: 40px; }
+@media (min-width: 1024px) {
+  .fs-sayfa-basi { padding: var(--s-7) 0 var(--s-8); }
+  .fs-sayfa-basi__grid { grid-template-columns: repeat(12, 1fr); column-gap: 24px; align-items: center; }
+  .fs-sayfa-basi__text { grid-column: 1 / span 7; }
+  .fs-sayfa-basi__aside { grid-column: 8 / span 5; }
+  .fs-sayfa-basi .fs-display { font-size: 52px; line-height: 56px; }
+}
+
+/* ── alan detay ── */
+.fs-isaretler { display: grid; border-top: 2px solid var(--murekkep); }
+.fs-isaretler li { display: grid; grid-template-columns: 28px 1fr; gap: 8px; padding: 14px 0; border-bottom: 1px solid var(--cizgi); font-size: 18px; line-height: 27px; max-width: 64ch; }
+.fs-isaretler li::before { content: ""; width: 12px; height: 12px; margin-top: 8px; border-radius: var(--r-tam); background: var(--nar); }
+.fs-yontem { display: grid; gap: var(--s-5); counter-reset: y; }
+.fs-yontem li { display: grid; grid-template-columns: 40px 1fr; gap: 12px; counter-increment: y; }
+.fs-yontem li::before { content: "0" counter(y); font-family: var(--font-serif); font-size: 15px; line-height: 27px; color: var(--nar); }
+.fs-yontem p { color: var(--murekkep); font-size: 18px; line-height: 28px; max-width: 60ch; }
+.fs-notkutu { padding: 14px 18px; border-left: 3px solid var(--zeytin); background: var(--zeytin-acik); border-radius: 0 var(--r-1) var(--r-1) 0; font-size: 16px; line-height: 24px; max-width: 64ch; }
+.fs-diger { display: grid; border-top: 2px solid var(--murekkep); }
+.fs .fs-diger a { display: grid; grid-template-columns: 40px 1fr 24px; align-items: center; gap: 8px; min-height: 60px; padding: 10px 0; border-bottom: 1px solid var(--cizgi); font-family: var(--font-serif); font-size: 20px; line-height: 26px; text-decoration: none; }
+.fs .fs-diger a:hover { color: var(--nar-koyu); }
+.fs-diger .fs-num { font-size: 14px; }
+.fs-diger .fs-ico { color: var(--nar); }
+
+/* ── ön görüşme çağrısı (koyu bant) ── */
+.fs-cagri { display: grid; gap: var(--s-5); }
+.fs-sec--gece .fs-cagri .fs-h2 { color: var(--kagit); }
+.fs-sec--gece .fs-cagri .fs-lead { color: var(--kagit-soluk); }
+.fs-sec--gece .fs-cagri .fs-kicker { color: var(--hardal); }
+.fs-cagri__cta { display: grid; gap: var(--s-3); }
+@media (min-width: 480px) { .fs-cagri__cta { display: flex; flex-wrap: wrap; } }
+.fs-cagri__liste { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 16px; line-height: 24px; color: var(--murekkep-acik); }
+.fs-sec--gece .fs-cagri__liste { color: var(--kagit-soluk); }
+.fs .fs-sec--gece .fs-cagri__liste a { color: var(--kagit); }
+.fs .fs-sec--gece .fs-cagri__liste a:hover { color: var(--hardal); }
+.fs-sec--gece .fs-btn--ana:focus-visible { outline-color: var(--hardal); }
+
+/* eski alan listesindeki sağa yaslamayı kartlarda ve sayfa başında kapat */
+.fs-alan .fs-area__who, .fs-sayfa-basi .fs-area__who { justify-content: flex-start; }
