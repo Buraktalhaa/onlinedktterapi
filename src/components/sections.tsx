@@ -287,7 +287,7 @@ export function Altbilgi() {
       <div className="fs-wrap">
         <div className="fs-footer__top">
           <div className="fs-footer__sig">
-            <Isaret ton="ters" boyut={44} />
+            <Isaret boyut={44} />
             <span className="fs-logo__ad">{site.ad}</span>
             <p>Dil ve konuşma terapisti. Yatağan, Muğla merkezli; Türkiye&apos;nin her yerine online seanslar.</p>
           </div>

@@ -58,17 +58,14 @@ const CIZIMLER: Record<string, ReactNode> = {
       <path d="M30 122h180" {...cizgi} />
     </>
   ),
-  // Aranan kelime: eksik harfler
+  // Dilin ucundaki kelime: konuşma balonunda "şey…", kelime aranıyor
   "afazi-ve-norojenik-bozukluklar": (
     <>
-      <rect x={34} y={42} width={172} height={70} rx={8} fill="var(--kart)" stroke={M} strokeWidth={2} />
-      <text x={92} y={88} textAnchor="end" fontSize={30}>ke</text>
-      <rect x={98} y={60} width={20} height={34} rx={3} fill="none" stroke="var(--nar)" strokeWidth={2} strokeDasharray="4 4" />
-      <rect x={124} y={60} width={20} height={34} rx={3} fill="none" stroke="var(--nar)" strokeWidth={2} strokeDasharray="4 4" />
-      <text x={150} y={88} fontSize={30}>me</text>
-      <circle cx={108} cy={128} r={3} fill="var(--nar)" />
-      <circle cx={120} cy={128} r={3} fill="var(--nar)" opacity={0.6} />
-      <circle cx={132} cy={128} r={3} fill="var(--nar)" opacity={0.3} />
+      <path d="M48 30h144a12 12 0 0 1 12 12v44a12 12 0 0 1-12 12H92l-22 20 4-20H48a12 12 0 0 1-12-12V42a12 12 0 0 1 12-12z" fill="var(--kart)" stroke={M} strokeWidth={2} strokeLinejoin="round" />
+      <text x={120} y={75} textAnchor="middle" fontSize={30}>şey…</text>
+      <circle cx={170} cy={122} r={3.5} fill="var(--nar)" />
+      <circle cx={184} cy={122} r={3.5} fill="var(--nar)" opacity={0.6} />
+      <circle cx={198} cy={122} r={3.5} fill="var(--nar)" opacity={0.3} />
     </>
   ),
   // Ev: seanslar arasındaki günler

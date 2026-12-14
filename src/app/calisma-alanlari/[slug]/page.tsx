@@ -44,7 +44,6 @@ export default async function Page({ params }: Props) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <a className="fs-skip" href="#icerik">İçeriğe geç</a>
       <UstCubuk />
       <main id="icerik">
         <SayfaBasi
