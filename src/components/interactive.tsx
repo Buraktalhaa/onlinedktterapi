@@ -9,6 +9,8 @@ import { Bolum, Buton, Ikon, Logo, cx } from "@/components/ui";
 /* ───────── Üst çubuk ───────── */
 export function UstCubuk() {
   const [acik, setAcik] = useState(false);
+  const yol = usePathname();
+  const aktif = (href: string) => (href === "/" ? yol === "/" : !href.includes("#") && yol.startsWith(href)) ? "page" as const : undefined;
   return (
     <header className="fs-header">
       <div className="fs-wrap">
@@ -16,7 +18,7 @@ export function UstCubuk() {
           <Logo href="/" />
           <nav className="fs-nav" aria-label="Ana menü">
             {site.nav.map(([href, ad]) => (
-              <Link key={href} href={href}>{ad}</Link>
+              <Link key={href} href={href} aria-current={aktif(href)}>{ad}</Link>
             ))}
           </nav>
           <Buton href="/iletisim" kucuk>İletişim</Buton>
@@ -28,7 +30,7 @@ export function UstCubuk() {
         {acik && (
           <nav id="fs-sheet" className="fs-sheet" aria-label="Mobil menü">
             {[...site.nav, ["/iletisim", "İletişim"] as const].map(([href, ad], i) => (
-              <Link key={href} href={href} onClick={() => setAcik(false)}>
+              <Link key={href} href={href} aria-current={aktif(href)} onClick={() => setAcik(false)}>
                 {ad}
                 <span className="fs-num">0{i + 1}</span>
               </Link>
@@ -82,6 +84,14 @@ export function SSS() {
    görünür olan .fs-rv öğelerine .is-in eklenir. */
 export function Reveal({ children }: { children?: ReactNode }) {
   const pathname = usePathname();
+  // Telefonda sabit WhatsApp butonu, hero'daki butonlar geçildikten sonra görünür.
+  useEffect(() => {
+    const kok = document.documentElement;
+    const guncelle = () => kok.classList.toggle("fs-kaydi", window.scrollY > 320);
+    guncelle();
+    window.addEventListener("scroll", guncelle, { passive: true });
+    return () => window.removeEventListener("scroll", guncelle);
+  }, []);
   useEffect(() => {
     if (!("IntersectionObserver" in window)) return;
     const io = new IntersectionObserver(

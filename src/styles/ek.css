@@ -85,3 +85,61 @@
 .fs-kanal-saat dt { color: var(--murekkep-acik); }
 .fs-kanal-saat dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
 .fs-cagri__cta .fs-btn--cizgi .fs-ico { width: 20px; height: 20px; }
+
+/* ── giriş (hero): güven bilgileri başlığın üstünde; masaüstünde tek ekrana sığar ── */
+.fs-hero { padding: var(--s-4) 0 var(--s-6); }
+.fs-hero__text { gap: var(--s-4); }
+.fs .fs-hero__meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; border: 0; font-size: 14px; line-height: 18px; color: var(--murekkep); }
+.fs-hero__meta li { padding: 5px 11px 5px 9px; background: var(--kart); border: 1px solid var(--cizgi); border-radius: var(--r-tam); }
+.fs-hero__meta li::before { width: 6px; height: 6px; margin-right: 7px; }
+.fs-hero .fs-display { font-size: 34px; line-height: 39px; }
+.fs-hero .fs-lead { font-size: 17px; line-height: 26px; }
+.fs-hero__cta { margin-top: 0; }
+@media (max-width: 479px) { .fs-hero__cta .fs-btn { width: 100%; } }
+@media (min-width: 400px) { .fs-hero .fs-display { font-size: 38px; line-height: 42px; } }
+@media (min-width: 768px) {
+  .fs-hero { padding: var(--s-6) 0 var(--s-7); }
+  .fs-hero .fs-display { font-size: 48px; line-height: 52px; }
+  .fs-hero .fs-lead { font-size: 18px; line-height: 28px; }
+}
+@media (min-width: 1024px) {
+  /* üst çubuk 80px; geri kalan ekran yüksekliğine göre ölçeklenir */
+  .fs-hero { min-height: min(calc(100svh - 80px), 900px); display: grid; align-items: center; padding: clamp(24px, 5vh, 80px) 0 clamp(32px, 6vh, 96px); }
+  .fs-hero__grid { align-items: center; }
+  .fs-hero__text, .fs-hero--foto .fs-hero__text { gap: clamp(14px, 2.6vh, 26px); }
+  .fs-hero .fs-display { font-size: clamp(38px, min(4.1vw, 6.6vh), 62px); line-height: 1.07; }
+  .fs-hero .fs-lead { font-size: clamp(16px, 2.3vh, 19px); line-height: 1.55; }
+  .fs-hero--foto .fs-hero__aside { padding-top: 0; }
+  .fs-hero--foto .fs-hero__foto { width: min(84%, calc((100svh - 340px) * 0.78)); }
+  .fs-hero--foto .fs-note { margin-top: clamp(-120px, -11vh, -56px); }
+}
+@media (min-width: 1024px) and (max-height: 760px) {
+  .fs-note { padding: 18px 18px 12px; }
+  .fs-note li { padding: 5px 0; font-size: 15px; line-height: 21px; }
+  .fs-note__head { padding-bottom: 8px; }
+}
+
+/* ── üst menü: etkin sayfa, dar masaüstünde sıkışmasın ── */
+.fs .fs-nav a[aria-current="page"] { border-bottom-color: var(--nar); }
+.fs .fs-sheet a[aria-current="page"] { color: var(--nar-koyu); }
+@media (min-width: 1024px) and (max-width: 1199px) { .fs-nav { gap: 18px; } .fs-header__bar { gap: var(--s-4); } }
+
+/* ── sabit WhatsApp: telefonda yalnızca ikon, içeriği kapatmasın ── */
+@media (max-width: 639px) {
+  .fs-fab { width: 56px; height: 56px; padding: 0; justify-content: center; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); }
+  .fs-fab span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .fs-fab .fs-ico { width: 28px; height: 28px; }
+}
+@media (max-width: 639px) {
+  .fs-fab { transition: opacity 200ms ease, transform 200ms ease; }
+  .fs-js:not(.fs-kaydi) .fs-fab { opacity: 0; transform: translateY(16px); pointer-events: none; }
+}
+
+/* 1024–1199: not kartı yazının üstüne binmesin */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .fs-hero--foto .fs-note { margin-left: 0; width: 86%; }
+}
+
+/* portre altyazısı: ad üstte, unvan altta */
+.fs-portrait__cap { display: grid; gap: 2px; }
+.fs-portrait__ipa { font-size: 17px; line-height: 22px; }

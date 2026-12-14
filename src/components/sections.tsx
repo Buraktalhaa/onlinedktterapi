@@ -30,7 +30,7 @@ export function Giris() {
       <div className="fs-wrap">
         <div className="fs-hero__grid">
           <div className="fs-hero__text">
-            <p className="fs-kicker">Dil ve konuşma terapisti · Muğla / Yatağan · Türkiye geneli online</p>
+            <p className="fs-kicker">Dil ve konuşma terapisti · Yatağan, Muğla</p>
             <h1 className="fs-display" id="giris-b">
               Çocuğunuzun konuşmasıyla ilgili içinize bir soru düştüyse,{" "}
               <span className="fs-wave">
@@ -52,7 +52,7 @@ export function Giris() {
             <ul className="fs-hero__meta" aria-label="Kısaca">
               <li>Hacettepe DKT mezunu</li>
               <li>Çocuk (2+) ve yetişkin</li>
-              <li>Yatağan, Muğla merkezli</li>
+              <li>Türkiye geneli online</li>
             </ul>
           </div>
           <div className="fs-hero__aside">
@@ -108,8 +108,7 @@ export function TanidikSorular() {
             <span className="fs-concern__alan">{v.alan}</span>
             <p className="fs-concern__soru">{v.soru}</p>
             <Link className="fs-concern__git" href={`/calisma-alanlari/${v.slug}`}>
-              <span className="fs-sr">{v.alan}: </span>
-              Çalışma alanı {v.no}
+              {v.alan} hakkında
               <Ikon ad="ok" />
             </Link>
           </li>
@@ -245,7 +244,8 @@ export function Hakkimda() {
             sizes="(min-width: 1024px) 360px, 140px"
           />
           <p className="fs-portrait__cap">
-            <span className="fs-portrait__ipa">/fej.za ʃa.han/</span> — Dil ve konuşma terapisti (Dkt.), Yatağan, Muğla.
+            <span className="fs-portrait__ipa">Dkt. Feyza Şahan</span>
+            Dil ve konuşma terapisti · Yatağan, Muğla
           </p>
         </div>
         <div className="fs-about__text fs-rv">
