@@ -62,7 +62,7 @@ export default async function Page({ params }: Props) {
             {alan.isaretler.map((m) => <li key={m}>{m}</li>)}
           </ul>
           <p className="fs-small fs-rv">
-            Bu liste tanı koymak için değil, fikir vermek için. Hiçbiri tam uymasa da içinize bir soru düştüyse yazın.
+            Bu liste yalnızca bilgilendirme amaçlıdır, tanı koymak için kullanılamaz. Bir endişeniz varsa değerlendirme için iletişime geçebilirsiniz.
           </p>
         </Bolum>
 

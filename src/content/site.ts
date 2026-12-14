@@ -1,60 +1,107 @@
 // Sitedeki tüm metinler ve iletişim bilgileri tek yerde.
+// Metinler eski siteden (eski-main) alındı; yalnızca sağlık tanıtım yönetmeliğine
+// aykırı ifadeler (ücretsiz, sonuç vaadi, karşılaştırma, ücret bilgisi) çıkarıldı.
 export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://dktfeyzasahan.com",
-  ad: "Dkt. Feyza Şahan",
+  ad: "DKT Feyza Şahan",
   kisaAd: "Feyza Şahan",
   unvan: "Dil ve Konuşma Terapisti",
   whatsapp: "905051245933",
-  whatsappMesaj: "Merhaba Feyza Hanım, ön görüşme hakkında bilgi almak istiyorum.",
+  whatsappMesaj: "Merhaba Feyza Hanım, terapi süreci hakkında bilgi almak istiyorum.",
   telefon: "+90 505 124 59 33",
   telefonHref: "tel:+905051245933",
   eposta: "dktfeyzasahan@gmail.com",
   instagram: "@mugla.dilkonusma",
   instagramHref: "https://www.instagram.com/mugla.dilkonusma/",
-  konum: "Yatağan, Muğla",
+  konum: "Muğla",
   // Yönetmelik m.5/1-ı: sitede son güncelleme tarihi ve site sorumlusunun iletişim bilgisi bulunmalı.
-  sonGuncelleme: "14 Aralık 2026",
+  sonGuncelleme: "15 Aralık 2026",
   saatler: [
     ["Her gün", "09.00 – 20.00"],
   ] as const,
-  // Gerçek / profesyonel portre gelince bu dosyayı değiştirmek yeterli; çerçeve ve ton aynı kalır.
-  foto: "/feyza-sahan-hero.jpeg" as string | null,
+  foto: "/feyza-sahan.jpeg" as string | null,
   nav: [
     ["/", "Ana sayfa"],
     ["/calisma-alanlari", "Çalışma alanları"],
-    ["/#surec", "Süreç"],
-    ["/#online", "Online terapi"],
+    ["/#surec", "Nasıl çalışıyorum?"],
+    ["/#kimler-icin", "Kimler için?"],
     ["/#hakkimda", "Hakkımda"],
-    ["/#sss", "S.S.S."],
+    ["/#sss", "SSS"],
   ] as const,
-  endiseler: [
-    { alan: "Gecikmiş konuşma", no: "01", slug: "gecikmis-dil-ve-konusma", soru: "Çocuğunuz 2 yaşını geçti ama hâlâ çok az kelime mi kullanıyor?" },
-    { alan: "Konuşma sesleri", no: "02", slug: "artikulasyon-ve-fonolojik-bozukluklar", soru: "Bazı sesleri söyleyemiyor ya da başka seslerle mi değiştiriyor? ‘Araba’ yerine ‘ayaba’ gibi." },
-    { alan: "Kekemelik", no: "03", slug: "kekemelik", soru: "Konuşurken takılıyor, söz almaktan ya da telefonla konuşmaktan kaçınıyor musunuz?" },
-    { alan: "İnme sonrası", no: "05", slug: "afazi-ve-norojenik-bozukluklar", soru: "Bir yakınınız ne demek istediğini biliyor ama kelimeleri bulmakta zorlanıyor mu?" },
-  ],
   adimlar: [
-    { ad: "Ön görüşme", sure: "Kısa tanışma", acik: "Telefonda ya da görüntülü, kısa bir tanışma. Sizi dinliyorum; terapiye gerçekten ihtiyaç olup olmadığını açıkça konuşuyoruz." },
-    { ad: "Değerlendirme", sure: "60 dakika", acik: "Oyun ve yaşa uygun testlerle bugünkü durumu ayrıntılı inceliyorum. Sonuçları ve hedefleri sizinle birlikte belirliyoruz." },
-    { ad: "Düzenli seanslar", sure: "40 dakika", acik: "Kukla, oyun ve ekranda birlikte kullandığımız materyallerle. Küçük çocuklarda siz de seansın içindesiniz." },
-    { ad: "Takip", sure: "Belirli aralıklarla", acik: "İlerlemeyi birlikte gözden geçiriyor, ev programını yeni hedeflere göre güncelliyoruz." },
+    {
+      ad: "Ön görüşme",
+      acik: "Yüz yüze ya da online kısa bir görüşmeyle sizi ve yaşadığınız iletişim zorluklarını dinliyor, ihtiyaçlarınızı birlikte değerlendiriyoruz.",
+    },
+    {
+      ad: "Değerlendirme ve terapi planı",
+      acik: "Gerekli değerlendirmelerin ardından, bireye özel ve bilimsel temelli bir terapi planı oluşturuyorum.",
+    },
+    {
+      ad: "Terapi süreci",
+      acik: "Belirlenen plan doğrultusunda, yüz yüze ya da online seanslarla terapi sürecine başlıyoruz. Aile bilgilendirmeleri ve ev destekleriyle süreci birlikte takip ediyoruz.",
+    },
   ],
-  online: [
-    { ad: "Ekran, oyunun bittiği yer değil.", acik: "Kuklam ekranın bu tarafında, kartlar ve oyunlar ortak ekranda. Çocuğunuz seçiyor, gösteriyor, cevap veriyor; seyirci kalmıyor." },
-    { ad: "Siz sürecin içindesiniz.", acik: "Seansta gördüğünüz yöntemleri haftanın geri kalanında evde sürdürüyorsunuz. Gelişimi asıl büyüten, seanslar arasındaki o günler." },
-    { ad: "Yol yok, bekleme salonu yok.", acik: "Çocuğunuz kendi evinde, en rahat olduğu yerde. Yatağan'dan Kars'a, Edirne'den Hatay'a — mesafe fark etmiyor." },
-  ],
+  kimlerIcin: {
+    baslik: "İletişimin yaşı yoktur",
+    aciklama:
+      "Terapi; ilk kelimelerini bekleyen bir çocuktan, sosyal hayata hazırlanan bir gence ya da yaşam kalitesini korumak isteyen bir yetişkine kadar herkes için aynı bilimsel titizlikle uygulanır.",
+    kapanis: "Her yaşta yanınızdayım.",
+    donemler: [
+      {
+        ad: "Çocukluk dönemi",
+        rozet: "Gelişim odaklı",
+        acik: "2-12 yaş arası çocuklarda oyun temelli, merak uyandıran ve eğlenceli seanslarla dil gelişimini destekliyorum.",
+      },
+      {
+        ad: "Gençlik ve ergenlik",
+        rozet: "Özgüven odaklı",
+        acik: "Sosyal çevre ve okul hayatında kendini daha özgüvenli ifade etmek isteyen gençlerle güncel yaklaşımlarla çalışıyorum.",
+      },
+      {
+        ad: "Yetişkinlik dönemi",
+        rozet: "İletişim odaklı",
+        acik: "Kekemelikten nörolojik rehabilitasyona kadar, günlük ve iş hayatında iletişimi güçlendirmeyi hedefliyorum.",
+      },
+    ],
+  },
   egitim: [
-    { yil: "Devam ediyor", okul: "Kapadokya Üniversitesi", bolum: "Yüksek lisans — Dil ve Konuşma Terapisi", suruyor: true },
-    { yil: "2021 – 2025", okul: "Hacettepe Üniversitesi", bolum: "Lisans — Dil ve Konuşma Terapisi", suruyor: false },
+    { yil: "2026 –", okul: "Kapadokya Üniversitesi", bolum: "Dil ve Konuşma Terapisi (Yüksek Lisans) · devam ediyor", suruyor: true },
+    { yil: "2021 – 2025", okul: "Hacettepe Üniversitesi", bolum: "Dil ve Konuşma Terapisi (Lisans)", suruyor: false },
   ],
   sss: [
-    { s: "Online terapi nasıl işliyor?", c: "Görüntülü görüşme üzerinden, sizin için uygun bir saatte buluşuyoruz. Ekranımı paylaşarak kartlar, oyunlar ve hikâyelerle çalışıyorum; kuklalarım da kamerada benimle. Seanstan önce ihtiyaç olursa evde hazır bulundurmanız gereken birkaç basit malzemeyi (oyuncak, kâğıt, kalem) size yazıyorum." },
-    { s: "Seanslar ne kadar sürüyor?", c: "Düzenli seanslar 40 dakika. İlk değerlendirme daha kapsamlı olduğu için 60 dakika sürüyor. Çok küçük çocuklarda seansın içinde kısa molalar veriyoruz; bu da sürenin bir parçası." },
-    { s: "İlk görüşmede neler konuşuyoruz?", c: "Ön görüşme kısa bir tanışmadır ve sizi hiçbir şeye bağlamaz. Amacı tanışmak, durumu dinlemek ve terapiye ihtiyaç olup olmadığını dürüstçe konuşmak. Gerek yoksa bunu da açıkça söylerim." },
-    { s: "Seanslara aile olarak katılıyor muyuz?", c: "Küçük çocuklarda ebeveynin seansta olması çok değerli; hem çocuk kendini güvende hisseder, hem de siz yöntemleri yakından görürsünüz. Büyük çocuklarda ve yetişkinlerde katılımı birlikte, ihtiyaca göre belirliyoruz. Her seansın sonunda size birkaç dakika ayırıyorum." },
-    { s: "Teknik olarak neye ihtiyacım var?", c: "Kameralı bir bilgisayar ya da tablet ve stabil bir internet bağlantısı yeterli. Telefonla da olur ama ekran büyüdükçe çocuğun katılımı kolaylaşır. Sessiz bir oda ve masada birkaç dakikalık hazırlık işimizi çok kolaylaştırır." },
-    { s: "Hangi yaştan itibaren çalışıyorsunuz?", c: "2 yaşından itibaren çocuklarla ve her yaştan yetişkinle çalışıyorum. Çocuğunuz 2 yaşından küçükse ve içinize bir soru düştüyse yine yazabilirsiniz; ne gözlemlemeniz gerektiğini birlikte konuşalım." },
+    {
+      s: "Seanslar yüz yüze mi, online mı?",
+      c: "İkisi de mümkün. Muğla'da yüz yüze, Türkiye'nin her yerinden online seanslar planlıyorum. Hangisinin size daha uygun olduğuna ön görüşmede birlikte karar veriyoruz.",
+    },
+    {
+      s: "Online terapi nasıl yapılır?",
+      c: "Online seanslar görüntülü görüşme üzerinden yapılır. Danışan, belirlenen gün ve saatte kendi ortamından seansa katılır. Seanslar etkileşimli materyaller ve oyunlarla desteklenir.",
+    },
+    {
+      s: "Hangi yaş gruplarıyla çalışıyorsunuz?",
+      c: "Hem çocuklarla (2 yaş ve üzeri) hem de yetişkinlerle çalışıyorum. Her yaş grubuna özel terapi programları ve materyaller hazırlıyorum. Erken çocukluk döneminden yetişkinliğe kadar tüm yaş gruplarında dil ve konuşma bozukluklarına yönelik destek veriyorum.",
+    },
+    {
+      s: "Bir seans ne kadar sürer?",
+      c: "Standart terapi seansları 40 dakika sürmektedir. Danışanın yaşı ve ihtiyaçlarına göre seans süreleri özelleştirilebilir. İlk değerlendirme seansı genellikle 60 dakika olarak planlanır.",
+    },
+    {
+      s: "Ne kadar sürede ilerleme görülür?",
+      c: "İlerleme süresi, danışanın yaşına, bozukluğun türüne ve şiddetine göre değişiklik gösterir. Her danışanın süreci kendine özgüdür; düzenli değerlendirmelerle ilerleme takip edilir.",
+    },
+    {
+      s: "Ailenin terapi sürecine katılımı gerekli mi?",
+      c: "Özellikle çocuk danışanlarda ailenin sürece aktif katılımı çok önemlidir. Seanslar sonunda ailelere ev ödevleri ve aktiviteler önerilir. Aile desteği, terapi sürecinin önemli bir parçasıdır.",
+    },
+    {
+      s: "Online terapi yüz yüze terapiden farklı mı?",
+      c: "Online seanslar da yüz yüze seanslar gibi planlı ve yapılandırılmış biçimde yürütülür; fark, seansın görüntülü görüşmeyle yapılmasıdır. Kendi ortamında olmak bazı çocuklara rahatlık sağlar. Hangi yolun uygun olduğunu ön görüşmede birlikte değerlendiriyoruz.",
+    },
+    {
+      s: "Online seanslar için neler gerekir?",
+      c: "Sağlam bir internet bağlantısı, kamera ve mikrofonlu bir bilgisayar, tablet veya akıllı telefon yeterlidir. Seanslar için kullanılacak platform hakkında önceden bilgi verilir ve gerekirse teknik destek sağlanır.",
+    },
   ],
 };
 

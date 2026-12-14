@@ -42,11 +42,11 @@ export function UstCubuk() {
   );
 }
 
-/* ───────── S.S.S. ───────── */
+/* ───────── SSS ───────── */
 export function SSS() {
   const [acik, setAcik] = useState(0);
   return (
-    <Bolum id="sss" no="06" etiket="Sık sorulanlar" zemin="koyu" baslik="Aklınızdaki sorular">
+    <Bolum id="sss" no="05" etiket="SSS" zemin="koyu" baslik="Sıkça sorulan sorular" giris="Terapi süreci hakkında en çok sorulan sorular.">
       <div className="fs-faq fs-rv">
         {site.sss.map((q, i) => {
           const on = acik === i;
@@ -73,7 +73,7 @@ export function SSS() {
         })}
       </div>
       <p className="fs-small fs-rv">
-        Sorunuz burada yoksa <Link href="/iletisim">bana yazın</Link> — kısa da olsa yanıtlarım.
+        <strong>Başka sorularınız mı var?</strong> Benimle <Link href="/iletisim">iletişime geçmekten</Link> çekinmeyin.
       </p>
     </Bolum>
   );
