@@ -15,9 +15,7 @@ export const site = {
   // Yönetmelik m.5/1-ı: sitede son güncelleme tarihi ve site sorumlusunun iletişim bilgisi bulunmalı.
   sonGuncelleme: "14 Aralık 2026",
   saatler: [
-    ["Pazartesi – Cuma", "09.00 – 18.00"],
-    ["Cumartesi", "09.00 – 14.00"],
-    ["Pazar", "Kapalı"],
+    ["Her gün", "09.00 – 20.00"],
   ] as const,
   // Gerçek / profesyonel portre gelince bu dosyayı değiştirmek yeterli; çerçeve ve ton aynı kalır.
   foto: "/feyza-sahan-hero.jpeg" as string | null,
