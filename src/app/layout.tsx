@@ -1,7 +1,6 @@
 import "@/app/globals.css";
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { Analytics } from "@vercel/analytics/next";
 import { Reveal } from "@/components/interactive";
 import { site } from "@/content/site";
 
@@ -23,7 +22,7 @@ const sans = localFont({
 
 const baslik = "Dkt. Feyza Şahan | Dil ve Konuşma Terapisti — Muğla, Yatağan · Online";
 const aciklama =
-  "Dkt. Feyza Şahan; Muğla Yatağan merkezli, Türkiye geneli online dil ve konuşma terapisi. Çocuklar (2+) ve yetişkinler: gecikmiş konuşma, artikülasyon, kekemelik, afazi. İlk görüşme ücretsiz.";
+  "Dkt. Feyza Şahan; Muğla Yatağan merkezli, Türkiye geneli online dil ve konuşma terapisi. Çocuklar (2+) ve yetişkinler: gecikmiş konuşma, artikülasyon, kekemelik, afazi. Ön görüşme için WhatsApp ya da e-postayla ulaşın.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -59,7 +58,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="fs">
         {children}
         <Reveal />
-        <Analytics />
       </body>
     </html>
   );

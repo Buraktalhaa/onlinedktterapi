@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { alanBul, alanlar } from "@/content/alanlar";
 import { site } from "@/content/site";
-import { Altbilgi, OnGorusmeCagri, SayfaBasi, WhatsAppButonu } from "@/components/sections";
+import { Altbilgi, SayfaBasi, WhatsAppButonu } from "@/components/sections";
 import { UstCubuk } from "@/components/interactive";
 import { AlanCizimi, AlanEtiketleri } from "@/components/alanlar";
 import { Bolum, Ikon } from "@/components/ui";
@@ -72,16 +72,12 @@ export default async function Page({ params }: Props) {
             {alan.calisma.map((c) => <li key={c}><p>{c}</p></li>)}
           </ol>
           {alan.not && <p className="fs-notkutu fs-rv">{alan.not}</p>}
+          <p className="fs-tumu fs-rv">
+            Sorularınız varsa <Link href="/iletisim">iletişim sayfasından</Link> bana ulaşabilirsiniz.
+          </p>
         </Bolum>
 
-        <OnGorusmeCagri
-          gece
-          no="03"
-          baslik="Bu size tanıdık geldiyse"
-          giris="Emin olmanız gerekmiyor. İlk görüşmemiz ücretsiz: siz anlatın, ben dinleyeyim ve ne yapabileceğimizi açıkça söyleyeyim."
-        />
-
-        <Bolum id="diger" no="04" etiket="Diğer alanlar" baslik="Diğer çalışma alanları">
+        <Bolum id="diger" no="03" etiket="Diğer alanlar" baslik="Diğer çalışma alanları">
           <nav className="fs-diger fs-rv" aria-label="Diğer çalışma alanları">
             {alanlar.filter((a) => a.slug !== alan.slug).map((a) => (
               <Link key={a.slug} href={`/calisma-alanlari/${a.slug}`}>

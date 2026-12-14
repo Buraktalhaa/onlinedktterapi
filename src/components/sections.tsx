@@ -10,7 +10,7 @@ export function NotKarti() {
     <aside className="fs-note" aria-label="Ön görüşmede neler konuşuruz">
       <div className="fs-note__head">
         <b>Ön görüşmede</b>
-        <span>ücretsiz · online</span>
+        <span>online · kısa tanışma</span>
       </div>
       <ol>
         <li>Sizi ve çocuğunuzu dinlerim.</li>
@@ -42,11 +42,11 @@ export function Giris() {
             </h1>
             <p className="fs-lead">
               Ben Dkt. Feyza Şahan. 2 yaşından itibaren çocuklarla ve yetişkinlerle online çalışıyorum;
-              seanslarımızda kukla, oyun ve ekranda birlikte kullandığımız materyaller var. İlk görüşmemiz
-              ücretsiz: siz anlatın, ben dinleyeyim ve ne yapabileceğimizi açıkça söyleyeyim.
+              seanslarımızda kukla, oyun ve ekranda birlikte kullandığımız materyaller var. İlk görüşmemizde
+              siz anlatın, ben dinleyeyim ve ne yapabileceğimizi açıkça söyleyeyim.
             </p>
             <div className="fs-hero__cta">
-              <Buton href="/on-gorusme" ikon="ok">Ücretsiz ön görüşme iste</Buton>
+              <Buton href="/iletisim" ikon="ok">Ön görüşme için yazın</Buton>
               <Buton href={waLink()} tur="cizgi" ikonOnce="wa" yeniSekme>WhatsApp&apos;tan yaz</Buton>
             </div>
             <ul className="fs-hero__meta" aria-label="Kısaca">
@@ -100,7 +100,7 @@ export function TanidikSorular() {
       no="02"
       etiket="Kimler için"
       baslik="En sık duyduğum endişeler"
-      giris="Ailelerin ve yetişkinlerin ön görüşmeye en çok getirdiği sorular bunlar. Biri size tanıdık geliyorsa doğru yerdesiniz."
+      giris="Ailelerin ve yetişkinlerin ön görüşmeye en çok getirdiği sorular bunlar. Biri size tanıdık geliyorsa ön görüşmede konuşabiliriz."
     >
       <ul className="fs-concerns">
         {site.endiseler.map((v) => (
@@ -132,7 +132,7 @@ export function Surec({ no = "03", etiket = "Süreç" }: { no?: string; etiket?:
       etiket={etiket}
       zemin="koyu"
       baslik="İlk mesajdan sonra neler oluyor?"
-      giris="Dört adım. İlki ücretsiz ve sizi hiçbir şeye bağlamıyor."
+      giris="Dört adım. İlki kısa bir tanışma ve sizi hiçbir şeye bağlamıyor."
     >
       <ol className="fs-steps">
         {site.adimlar.map((a, i) => (
@@ -197,9 +197,9 @@ export function OnlineSeans() {
               <span className="fs-num" style={{ color: "inherit" }}>04</span>
               Online terapi
             </p>
-            <h2 className="fs-h2" id="online-b">Online terapi gerçekten işe yarar mı?</h2>
+            <h2 className="fs-h2" id="online-b">Online seans nasıl geçiyor?</h2>
             <p className="fs-online__answer">
-              Bunu sormanız çok doğal. Benim cevabım: doğru kurulduğunda, <em>evet.</em>
+              Bunu merak etmeniz çok doğal. Ekranın iki yanında <em>neler olduğunu</em> anlatayım.
             </p>
           </div>
           <div className="fs-online__fig fs-rv">
@@ -312,7 +312,10 @@ export function Altbilgi() {
           </div>
         </div>
         <div className="fs-footer__bottom">
-          <span>© {new Date().getFullYear()} {site.ad}</span>
+          <span>
+            © {new Date().getFullYear()} {site.ad} · Son güncelleme: {site.sonGuncelleme} · Site sorumlusu: {site.ad},{" "}
+            <a href={`mailto:${site.eposta}`}>{site.eposta}</a>
+          </span>
           <nav aria-label="Yasal metinler">
             <Link href="/kvkk">KVKK Aydınlatma Metni</Link>
             <Link href="/gizlilik">Gizlilik Politikası</Link>
@@ -381,13 +384,13 @@ export function OnGorusmeCagri({ id, no, baslik, giris, gece }: CagriProps) {
         <div className="fs-cagri fs-rv">
           <p className="fs-kicker">
             {no && <span className="fs-num" style={{ color: "inherit" }}>{no}</span>}
-            Ücretsiz ön görüşme
+            Ön görüşme
           </p>
           <h2 className="fs-h2" id={`${id ?? "cagri"}-b`}>{baslik}</h2>
           <p className="fs-lead">{giris}</p>
           <div className="fs-cagri__cta">
-            <Buton href="/on-gorusme" ikon="ok">Ön görüşme formunu doldur</Buton>
             <Buton href={waLink()} tur="wa" ikonOnce="wa" yeniSekme>WhatsApp&apos;tan yaz</Buton>
+            <Buton href={`mailto:${site.eposta}`} tur="cizgi" ikonOnce="eposta">E-posta gönder</Buton>
           </div>
           <p className="fs-cagri__liste">
             <a href={site.telefonHref}>{site.telefon}</a>
@@ -397,5 +400,44 @@ export function OnGorusmeCagri({ id, no, baslik, giris, gece }: CagriProps) {
         </div>
       </div>
     </section>
+  );
+}
+
+/* ───────── İletişim kanalları (form yok: site kişisel veri toplamaz) ───────── */
+export function IletisimKanallari() {
+  const kanallar = [
+    { ikon: "wa" as const, ad: "WhatsApp", deger: site.telefon, acik: "En hızlısı. Kısa bir mesaj bırakın, uygun olduğum ilk anda dönerim.", href: waLink(), yeniSekme: true, eylem: "WhatsApp'tan yaz", tur: "wa" as const },
+    { ikon: "telefon" as const, ad: "Telefon", deger: site.telefon, acik: "Çalışma saatlerim içinde arayabilirsiniz. Seanstaysam dönüş yaparım.", href: site.telefonHref, eylem: "Ara", tur: "cizgi" as const },
+    { ikon: "eposta" as const, ad: "E-posta", deger: site.eposta, acik: "Uzun anlatmak isterseniz e-posta daha rahat olabilir.", href: `mailto:${site.eposta}`, eylem: "E-posta gönder", tur: "cizgi" as const },
+  ];
+  return (
+    <div className="fs-kanallar">
+      <ul className="fs-kanal-liste">
+        {kanallar.map((k) => (
+          <li key={k.ad} className="fs-kanal fs-rv">
+            <span className="fs-kanal__ikon"><Ikon ad={k.ikon} /></span>
+            <h3 className="fs-h3">{k.ad}</h3>
+            <a className="fs-kanal__deger" href={k.href} target={k.yeniSekme ? "_blank" : undefined} rel={k.yeniSekme ? "noopener" : undefined}>{k.deger}</a>
+            <p className="fs-p">{k.acik}</p>
+            <Buton href={k.href} tur={k.tur} ikonOnce={k.ikon} tam yeniSekme={k.yeniSekme}>{k.eylem}</Buton>
+          </li>
+        ))}
+      </ul>
+      <div className="fs-kanal-alt fs-rv">
+        <p className="fs-notkutu">
+          İlk mesajınızda ayrıntılı sağlık bilgisi, rapor ya da tanı paylaşmanıza gerek yok; bunları ön görüşmede
+          konuşabiliriz. Mesajlarınız yalnızca size dönüş yapmak için kullanılır —{" "}
+          <Link href="/kvkk">KVKK Aydınlatma Metni</Link>.
+        </p>
+        <dl className="fs-kanal-saat">
+          {site.saatler.map(([gun, saat]) => (
+            <div key={gun}>
+              <dt>{gun}</dt>
+              <dd>{saat}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </div>
   );
 }

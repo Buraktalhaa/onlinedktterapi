@@ -21,10 +21,6 @@ export function MetinSayfasi({ metin: d }: { metin: YasalMetin }) {
       </header>
       <main className="fs-sec fs-doc">
         <div className="fs-wrap">
-          <p className="fs-doc__taslak" role="note">
-            <b>Taslak metin. </b>
-            Köşeli parantezli kısımlar ve metnin tamamı bir hukukçu tarafından kontrol edilecektir.
-          </p>
           <div className="fs-grid">
             <nav className="fs-grid__side fs-doc__toc" aria-label="Bu sayfada">
               <p className="fs-kicker">Bu sayfada</p>

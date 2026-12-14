@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Altbilgi, OnGorusmeCagri, SayfaBasi, WhatsAppButonu } from "@/components/sections";
+import { Altbilgi, SayfaBasi, WhatsAppButonu } from "@/components/sections";
 import { UstCubuk } from "@/components/interactive";
 import { AlanKartlari } from "@/components/alanlar";
 
@@ -27,10 +27,6 @@ export default function Page() {
             <AlanKartlari />
           </div>
         </section>
-        <OnGorusmeCagri
-          baslik="Hangisi olduğundan emin değil misiniz?"
-          giris="Sorun değil. Ön görüşmede anlatın, birlikte bakalım; terapi gerekmiyorsa bunu da açıkça söylerim."
-        />
       </main>
       <Altbilgi />
       <WhatsAppButonu />

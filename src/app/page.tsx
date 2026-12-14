@@ -69,8 +69,8 @@ export default function HomePage() {
         <OnGorusmeCagri
           id="iletisim"
           no="07"
-          baslik="Ücretsiz ön görüşme için yazın"
-          giris="Formu doldurun, sizi arayayım. Hızlı olsun derseniz WhatsApp da olur. Muğla'dan da, Türkiye'nin başka bir şehrinden de yazabilirsiniz."
+          baslik="Ön görüşme için yazın"
+          giris="WhatsApp'tan, telefonla ya da e-postayla ulaşın; size çalışma saatlerim içinde dönüş yapayım. Muğla'dan da, Türkiye'nin başka bir şehrinden de yazabilirsiniz."
         />
       </main>
       <Altbilgi />

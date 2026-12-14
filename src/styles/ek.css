@@ -67,3 +67,21 @@
 
 /* eski alan listesindeki sağa yaslamayı kartlarda ve sayfa başında kapat */
 .fs-alan .fs-area__who, .fs-sayfa-basi .fs-area__who { justify-content: flex-start; }
+
+/* ── iletişim kanalları (form yok) ── */
+.fs-kanallar { display: grid; gap: var(--s-6); }
+.fs-kanal-liste { display: grid; gap: 20px; }
+@media (min-width: 900px) { .fs-kanal-liste { grid-template-columns: repeat(3, 1fr); } }
+.fs-kanal { display: grid; grid-template-rows: auto auto auto 1fr auto; gap: 10px; padding: 24px 22px 22px; background: var(--kart); border: 1px solid var(--cizgi); border-radius: var(--r-2); }
+.fs-kanal__ikon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: var(--r-tam); background: var(--nar-acik); color: var(--nar-koyu); margin-bottom: 4px; }
+.fs-kanal:first-child .fs-kanal__ikon { background: var(--whatsapp); color: var(--whatsapp-yazi); }
+.fs .fs-kanal__deger { font-size: 18px; line-height: 26px; font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+.fs .fs-kanal__deger:hover { text-decoration: underline; text-decoration-color: var(--nar); }
+.fs-kanal .fs-p { font-size: 16px; line-height: 24px; margin-bottom: 8px; }
+.fs-kanal-alt { display: grid; gap: var(--s-5); align-items: start; }
+@media (min-width: 900px) { .fs-kanal-alt { grid-template-columns: 3fr 2fr; gap: 40px; } }
+.fs-kanal-saat { display: grid; gap: 2px; }
+.fs-kanal-saat div { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--cizgi); font-size: 16px; line-height: 22px; }
+.fs-kanal-saat dt { color: var(--murekkep-acik); }
+.fs-kanal-saat dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+.fs-cagri__cta .fs-btn--cizgi .fs-ico { width: 20px; height: 20px; }

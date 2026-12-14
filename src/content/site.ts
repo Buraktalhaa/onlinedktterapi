@@ -5,13 +5,15 @@ export const site = {
   kisaAd: "Feyza Şahan",
   unvan: "Dil ve Konuşma Terapisti",
   whatsapp: "905051245933",
-  whatsappMesaj: "Merhaba Feyza Hanım, ücretsiz ön görüşme hakkında bilgi almak istiyorum.",
+  whatsappMesaj: "Merhaba Feyza Hanım, ön görüşme hakkında bilgi almak istiyorum.",
   telefon: "+90 505 124 59 33",
   telefonHref: "tel:+905051245933",
   eposta: "dktfeyzasahan@gmail.com",
   instagram: "@mugla.dilkonusma",
   instagramHref: "https://www.instagram.com/mugla.dilkonusma/",
   konum: "Yatağan, Muğla",
+  // Yönetmelik m.5/1-ı: sitede son güncelleme tarihi ve site sorumlusunun iletişim bilgisi bulunmalı.
+  sonGuncelleme: "14 Aralık 2026",
   saatler: [
     ["Pazartesi – Cuma", "09.00 – 18.00"],
     ["Cumartesi", "09.00 – 14.00"],
@@ -33,7 +35,7 @@ export const site = {
     { alan: "İnme sonrası", no: "05", slug: "afazi-ve-norojenik-bozukluklar", soru: "Bir yakınınız ne demek istediğini biliyor ama kelimeleri bulmakta zorlanıyor mu?" },
   ],
   adimlar: [
-    { ad: "Ön görüşme", sure: "Ücretsiz", acik: "Telefonda ya da görüntülü, kısa bir tanışma. Sizi dinliyorum; terapiye gerçekten ihtiyaç olup olmadığını açıkça konuşuyoruz." },
+    { ad: "Ön görüşme", sure: "Kısa tanışma", acik: "Telefonda ya da görüntülü, kısa bir tanışma. Sizi dinliyorum; terapiye gerçekten ihtiyaç olup olmadığını açıkça konuşuyoruz." },
     { ad: "Değerlendirme", sure: "60 dakika", acik: "Oyun ve yaşa uygun testlerle bugünkü durumu ayrıntılı inceliyorum. Sonuçları ve hedefleri sizinle birlikte belirliyoruz." },
     { ad: "Düzenli seanslar", sure: "40 dakika", acik: "Kukla, oyun ve ekranda birlikte kullandığımız materyallerle. Küçük çocuklarda siz de seansın içindesiniz." },
     { ad: "Takip", sure: "Belirli aralıklarla", acik: "İlerlemeyi birlikte gözden geçiriyor, ev programını yeni hedeflere göre güncelliyoruz." },
@@ -49,12 +51,11 @@ export const site = {
   ],
   sss: [
     { s: "Online terapi nasıl işliyor?", c: "Görüntülü görüşme üzerinden, sizin için uygun bir saatte buluşuyoruz. Ekranımı paylaşarak kartlar, oyunlar ve hikâyelerle çalışıyorum; kuklalarım da kamerada benimle. Seanstan önce ihtiyaç olursa evde hazır bulundurmanız gereken birkaç basit malzemeyi (oyuncak, kâğıt, kalem) size yazıyorum." },
-    { s: "Seanslar ne kadar sürüyor?", c: "Düzenli seanslar 0 dakika. İlk değerlendirme daha kapsamlı olduğu için 60 dakika sürüyor. Çok küçük çocuklarda seansın içinde kısa molalar veriyoruz; bu da sürenin bir parçası." },
-    { s: "İlk görüşme gerçekten ücretsiz mi?", c: "Evet. Ön görüşme ücretsizdir ve sizi hiçbir şeye bağlamaz. Amacı tanışmak, durumu dinlemek ve terapiye ihtiyaç olup olmadığını dürüstçe konuşmak. Gerek yoksa bunu da açıkça söylerim." },
+    { s: "Seanslar ne kadar sürüyor?", c: "Düzenli seanslar 40 dakika. İlk değerlendirme daha kapsamlı olduğu için 60 dakika sürüyor. Çok küçük çocuklarda seansın içinde kısa molalar veriyoruz; bu da sürenin bir parçası." },
+    { s: "İlk görüşmede neler konuşuyoruz?", c: "Ön görüşme kısa bir tanışmadır ve sizi hiçbir şeye bağlamaz. Amacı tanışmak, durumu dinlemek ve terapiye ihtiyaç olup olmadığını dürüstçe konuşmak. Gerek yoksa bunu da açıkça söylerim." },
     { s: "Seanslara aile olarak katılıyor muyuz?", c: "Küçük çocuklarda ebeveynin seansta olması çok değerli; hem çocuk kendini güvende hisseder, hem de siz yöntemleri yakından görürsünüz. Büyük çocuklarda ve yetişkinlerde katılımı birlikte, ihtiyaca göre belirliyoruz. Her seansın sonunda size birkaç dakika ayırıyorum." },
     { s: "Teknik olarak neye ihtiyacım var?", c: "Kameralı bir bilgisayar ya da tablet ve stabil bir internet bağlantısı yeterli. Telefonla da olur ama ekran büyüdükçe çocuğun katılımı kolaylaşır. Sessiz bir oda ve masada birkaç dakikalık hazırlık işimizi çok kolaylaştırır." },
-    { s: "Ücretlendirme nasıl?", c: "Ücretleri ön görüşmede, önerdiğim seans sıklığıyla birlikte açıkça paylaşıyorum. Değerlendirme ve düzenli seanslar ayrı ücretlendirilir; sürpriz bir kalem çıkmaz." },
-    { s: "Hangi yaştan itibaren çalışıyorsunuz?", c: "2 yaşından itibaren çocuklarla ve her yaştan yetişkinle çalışıyorum. Çocuğunuz 2 yaşından küçükse ve içinize bir soru düştüyse yine yazın; ne gözlemlemeniz gerektiğini birlikte konuşalım." },
+    { s: "Hangi yaştan itibaren çalışıyorsunuz?", c: "2 yaşından itibaren çocuklarla ve her yaştan yetişkinle çalışıyorum. Çocuğunuz 2 yaşından küçükse ve içinize bir soru düştüyse yine yazabilirsiniz; ne gözlemlemeniz gerektiğini birlikte konuşalım." },
   ],
 };
 
