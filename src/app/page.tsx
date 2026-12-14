@@ -55,7 +55,6 @@ export default function HomePage() {
     <div id="ust">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(isletmeSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sssSchema) }} />
-      <a className="fs-skip" href="#icerik">İçeriğe geç</a>
       <UstCubuk />
       <main id="icerik">
         <Giris />

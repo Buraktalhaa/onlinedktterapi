@@ -13,7 +13,6 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <a className="fs-skip" href="#icerik">İçeriğe geç</a>
       <UstCubuk />
       <main id="icerik">
         <SayfaBasi

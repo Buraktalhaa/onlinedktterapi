@@ -9,8 +9,6 @@ body { margin: 0; background: var(--kagit); color: var(--murekkep); font-family:
 .fs a:hover { color: var(--nar-koyu); }
 .fs :focus-visible { outline: 2px solid var(--odak); outline-offset: 2px; }
 .fs-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.fs-skip { position: absolute; left: 12px; top: -60px; z-index: 100; padding: 10px 16px; background: var(--murekkep); color: var(--kagit) !important; border-radius: var(--r-1); }
-.fs-skip:focus { top: 12px; }
 
 /* ── tipografi ── */
 .fs-display, .fs-h2, .fs-h3, .fs-num { font-family: var(--font-serif); font-weight: 400; color: var(--murekkep); }
@@ -310,9 +308,6 @@ body { margin: 0; background: var(--kagit); color: var(--murekkep); font-family:
 .fs-footer .fs-hours dd { margin: 0; font-variant-numeric: tabular-nums; }
 
 /* ── yasal metin sayfası ── */
-.fs-geri { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; min-height: 44px; }
-.fs .fs-geri { text-decoration: none; }
-.fs-ico--ters { transform: rotate(180deg); }
 .fs-doc { padding-top: var(--s-6); }
 .fs-doc__toc ol { display: grid; gap: 2px; counter-reset: none; }
 .fs-doc__toc a { display: flex; gap: 10px; align-items: baseline; padding: 6px 0; font-size: 15px; line-height: 21px; text-decoration: none; }

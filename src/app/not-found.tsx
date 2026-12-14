@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { waLink } from "@/content/site";
-import { Buton, Isaret, Logo } from "@/components/ui";
+import { Buton, Isaret } from "@/components/ui";
+import { UstCubuk } from "@/components/interactive";
 import { Altbilgi } from "@/components/sections";
 
 export const metadata: Metadata = {
@@ -11,13 +12,7 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <>
-      <header className="fs-header">
-        <div className="fs-wrap">
-          <div className="fs-header__bar">
-            <Logo href="/" />
-          </div>
-        </div>
-      </header>
+      <UstCubuk />
       <main className="fs-404">
         <div className="fs-wrap fs-404__in">
           <div className="fs-404__isaret" aria-hidden="true">
