@@ -423,20 +423,33 @@ export function IletisimKanallari() {
           </li>
         ))}
       </ul>
-      <div className="fs-kanal-alt fs-rv">
-        <p className="fs-notkutu">
-          İlk mesajınızda ayrıntılı sağlık bilgisi, rapor ya da tanı paylaşmanıza gerek yok; bunları ön görüşmede
-          konuşabiliriz. Mesajlarınız yalnızca size dönüş yapmak için kullanılır —{" "}
-          <Link href="/kvkk">KVKK Aydınlatma Metni</Link>.
-        </p>
-        <dl className="fs-kanal-saat">
-          {site.saatler.map(([gun, saat]) => (
-            <div key={gun}>
-              <dt>{gun}</dt>
-              <dd>{saat}</dd>
-            </div>
-          ))}
-        </dl>
+      <div className="fs-kanal-alt">
+        <div className="fs-kanal-bilgi fs-rv">
+          <span className="fs-kanal-bilgi__ikon"><Ikon ad="saat" /></span>
+          <div>
+            <h3 className="fs-kanal-bilgi__baslik">Çalışma saatleri</h3>
+            {site.saatler.map(([gun, saat]) => (
+              <p key={gun} className="fs-kanal-bilgi__saat">
+                {gun} <b>{saat}</b>
+              </p>
+            ))}
+            <p className="fs-kanal-bilgi__metin">Seanstaysam mesajınıza ilk boş anımda dönerim.</p>
+          </div>
+        </div>
+        <div className="fs-kanal-bilgi fs-rv">
+          <span className="fs-kanal-bilgi__ikon"><Ikon ad="kilit" /></span>
+          <div>
+            <h3 className="fs-kanal-bilgi__baslik">Gizliliğiniz</h3>
+            <p className="fs-kanal-bilgi__metin">
+              İlk mesajınızda rapor ya da tanı paylaşmanıza gerek yok; bunları ön görüşmede konuşuruz. Mesajlarınız
+              yalnızca size dönüş yapmak için kullanılır.
+            </p>
+            <Link className="fs-kanal-bilgi__link" href="/kvkk">
+              KVKK Aydınlatma Metni
+              <Ikon ad="ok" />
+            </Link>
+          </div>
+        </div>
       </div>
     </div>
   );

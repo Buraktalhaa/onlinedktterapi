@@ -45,7 +45,7 @@
 .fs-yontem li { display: grid; grid-template-columns: 40px 1fr; gap: 12px; counter-increment: y; }
 .fs-yontem li::before { content: "0" counter(y); font-family: var(--font-serif); font-size: 15px; line-height: 27px; color: var(--nar); }
 .fs-yontem p { color: var(--murekkep); font-size: 18px; line-height: 28px; max-width: 60ch; }
-.fs-notkutu { padding: 14px 18px; border-left: 3px solid var(--zeytin); background: var(--zeytin-acik); border-radius: 0 var(--r-1) var(--r-1) 0; font-size: 16px; line-height: 24px; max-width: 64ch; }
+.fs .fs-notkutu { padding: 14px 18px; border-left: 3px solid var(--zeytin); background: var(--zeytin-acik); border-radius: 0 var(--r-1) var(--r-1) 0; font-size: 16px; line-height: 24px; max-width: 64ch; }
 .fs-diger { display: grid; border-top: 2px solid var(--murekkep); }
 .fs .fs-diger a { display: grid; grid-template-columns: 40px 1fr 24px; align-items: center; gap: 8px; min-height: 60px; padding: 10px 0; border-bottom: 1px solid var(--cizgi); font-family: var(--font-serif); font-size: 20px; line-height: 26px; text-decoration: none; }
 .fs .fs-diger a:hover { color: var(--nar-koyu); }
@@ -78,12 +78,18 @@
 .fs .fs-kanal__deger { font-size: 18px; line-height: 26px; font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
 .fs .fs-kanal__deger:hover { text-decoration: underline; text-decoration-color: var(--nar); }
 .fs-kanal .fs-p { font-size: 16px; line-height: 24px; margin-bottom: 8px; }
-.fs-kanal-alt { display: grid; gap: var(--s-5); align-items: start; }
-@media (min-width: 900px) { .fs-kanal-alt { grid-template-columns: 3fr 2fr; gap: 40px; } }
-.fs-kanal-saat { display: grid; gap: 2px; }
-.fs-kanal-saat div { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--cizgi); font-size: 16px; line-height: 22px; }
-.fs-kanal-saat dt { color: var(--murekkep-acik); }
-.fs-kanal-saat dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+.fs-kanal-alt { display: grid; gap: 20px; }
+@media (min-width: 900px) { .fs-kanal-alt { grid-template-columns: 1fr 1fr; } }
+.fs-kanal-bilgi { display: grid; grid-template-columns: 44px 1fr; gap: 16px; align-items: start; padding: 22px; background: var(--kagit-koyu); border-radius: var(--r-2); }
+.fs-kanal-bilgi__ikon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: var(--r-tam); background: var(--kart); color: var(--zeytin); }
+.fs-kanal-bilgi > div { display: grid; gap: 6px; }
+.fs .fs-kanal-bilgi__baslik { font-family: var(--font-serif); font-weight: 400; font-size: 20px; line-height: 26px; }
+.fs-kanal-bilgi__saat { display: flex; justify-content: space-between; gap: 16px; max-width: 320px; padding: 6px 0; border-bottom: 1px solid var(--cizgi); font-size: 16px; line-height: 22px; color: var(--murekkep-acik); }
+.fs-kanal-bilgi__saat b { color: var(--murekkep); font-variant-numeric: tabular-nums; }
+.fs-kanal-bilgi__metin { font-size: 15px; line-height: 23px; color: var(--murekkep-acik); }
+.fs .fs-kanal-bilgi__link { justify-self: start; display: inline-flex; align-items: center; gap: 6px; margin-top: 2px; font-size: 15px; line-height: 20px; font-weight: 700; color: var(--nar); text-decoration: none; }
+.fs .fs-kanal-bilgi__link:hover { color: var(--nar-koyu); text-decoration: underline; }
+.fs-kanal-bilgi__link .fs-ico { width: 16px; height: 16px; stroke-width: 2.2; }
 .fs-cagri__cta .fs-btn--cizgi .fs-ico { width: 20px; height: 20px; }
 
 /* ── giriş (hero): güven bilgileri başlığın üstünde; masaüstünde tek ekrana sığar ── */
