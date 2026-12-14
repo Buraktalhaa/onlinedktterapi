@@ -13,7 +13,7 @@ const guncelleme = "14 Aralık 2026";
 export const kvkk: YasalMetin = {
   baslik: "KVKK Aydınlatma Metni",
   aciklama:
-    "Dkt. Feyza Şahan web sitesi üzerinden paylaşılan kişisel verilerin işlenmesine ilişkin aydınlatma metni.",
+    "DKT Feyza Şahan web sitesi üzerinden paylaşılan kişisel verilerin işlenmesine ilişkin aydınlatma metni.",
   guncelleme,
   giris:
     "Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) m.10 kapsamında, benimle WhatsApp, e-posta ya da telefonla iletişime geçtiğinizde kişisel verilerinizin nasıl işlendiğini açıklar. Web sitesinde form, çerez ya da ziyaretçi takip aracı yoktur.",
@@ -21,7 +21,7 @@ export const kvkk: YasalMetin = {
     {
       id: "veri-sorumlusu", b: "Veri sorumlusu",
       p: [
-        "Dkt. Feyza Şahan — Dil ve Konuşma Terapisti, Yatağan / Muğla. İletişim: dktfeyzasahan@gmail.com",
+        "DKT Feyza Şahan — Dil ve Konuşma Terapisti, Muğla. İletişim: dktfeyzasahan@gmail.com",
       ],
     },
     {
@@ -99,7 +99,7 @@ export const kvkk: YasalMetin = {
 
 export const gizlilik: YasalMetin = {
   baslik: "Gizlilik Politikası",
-  aciklama: "Dkt. Feyza Şahan web sitesinin gizlilik politikası.",
+  aciklama: "DKT Feyza Şahan web sitesinin gizlilik politikası.",
   guncelleme,
   giris:
     "Bu sayfa, web sitemi ziyaret ettiğinizde ve benimle iletişime geçtiğinizde hangi bilgilerin toplandığını açıklar.",
@@ -143,7 +143,7 @@ export const gizlilik: YasalMetin = {
 
 export const cerez: YasalMetin = {
   baslik: "Çerez Politikası",
-  aciklama: "Dkt. Feyza Şahan web sitesinin çerez politikası.",
+  aciklama: "DKT Feyza Şahan web sitesinin çerez politikası.",
   guncelleme,
   giris: "Bu sayfa, web sitemde çerezlerin kullanılıp kullanılmadığını açıklar.",
   bolumler: [

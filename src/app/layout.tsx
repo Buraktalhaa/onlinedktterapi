@@ -20,9 +20,9 @@ const sans = localFont({
   display: "swap",
 });
 
-const baslik = "Dkt. Feyza Şahan | Dil ve Konuşma Terapisti — Muğla, Yatağan · Online";
+const baslik = "DKT Feyza Şahan | Muğla Dil ve Konuşma Terapisti · Yüz Yüze ve Online";
 const aciklama =
-  "Dkt. Feyza Şahan; Muğla Yatağan merkezli, Türkiye geneli online dil ve konuşma terapisi. Çocuklar (2+) ve yetişkinler: gecikmiş konuşma, artikülasyon, kekemelik, afazi. Ön görüşme için WhatsApp ya da e-postayla ulaşın.";
+  "DKT Feyza Şahan; Muğla'da yüz yüze, Türkiye geneli online dil ve konuşma terapisi. Çocuklar (2 yaş ve üzeri) ve yetişkinler: gecikmiş konuşma, artikülasyon, kekemelik, otizm, afazi. Ön görüşme için WhatsApp, telefon ya da e-postayla ulaşın.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

@@ -6,9 +6,8 @@ import {
   Giris,
   Hakkimda,
   OnGorusmeCagri,
-  OnlineSeans,
   Surec,
-  TanidikSorular,
+  KimlerIcin,
   WhatsAppButonu,
 } from "@/components/sections";
 import { SSS, UstCubuk } from "@/components/interactive";
@@ -21,7 +20,7 @@ const isletmeSchema = {
   image: `${site.url}/opengraph-image.png`,
   telephone: "+905051245933",
   email: site.eposta,
-  address: { "@type": "PostalAddress", addressLocality: "Yatağan", addressRegion: "Muğla", addressCountry: "TR" },
+  address: { "@type": "PostalAddress", addressRegion: "Muğla", addressCountry: "TR" },
   areaServed: [
     { "@type": "AdministrativeArea", name: "Muğla" },
     { "@type": "Country", name: "Türkiye" },
@@ -34,7 +33,7 @@ const isletmeSchema = {
   founder: {
     "@type": "Person",
     name: site.kisaAd,
-    honorificPrefix: "Dkt.",
+    honorificPrefix: "DKT",
     jobTitle: site.unvan,
     alumniOf: { "@type": "CollegeOrUniversity", name: "Hacettepe Üniversitesi" },
   },
@@ -59,16 +58,15 @@ export default function HomePage() {
       <main id="icerik">
         <Giris />
         <CalismaAlanlari />
-        <TanidikSorular />
         <Surec />
-        <OnlineSeans />
+        <KimlerIcin />
         <Hakkimda />
         <SSS />
         <OnGorusmeCagri
           id="iletisim"
-          no="07"
-          baslik="Ön görüşme için yazın"
-          giris="WhatsApp'tan, telefonla ya da e-postayla ulaşın; size çalışma saatlerim içinde dönüş yapayım. Muğla'dan da, Türkiye'nin başka bir şehrinden de yazabilirsiniz."
+          no="06"
+          baslik="Terapi için ilk adımı atın"
+          giris="Ön görüşme için WhatsApp'tan, telefonla ya da e-postayla yazın; size çalışma saatlerim içinde dönüş yapayım."
         />
       </main>
       <Altbilgi />

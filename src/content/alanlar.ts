@@ -1,5 +1,5 @@
 // Çalışma alanları: ana sayfadaki kısa özet ve /calisma-alanlari/[slug] detay sayfası.
-// Yazı dili: Feyza'nın ağzından, tanı koymayan, söz vermeyen, sakin.
+// Adlar ve kısa açıklamalar eski siteden; detay metinleri tanı koymayan, sonuç vaat etmeyen dilde.
 export type Alan = {
   slug: string;
   no: string;
@@ -18,15 +18,15 @@ export const alanlar: Alan[] = [
   {
     slug: "gecikmis-dil-ve-konusma",
     no: "01",
-    ad: "Gecikmiş dil ve konuşma",
+    ad: "Gecikmiş Dil ve Konuşma",
     kim: ["Çocuk"],
-    ozet: "Yaşıtlarına göre az kelime kullanan ya da cümle kurmakta zorlanan çocuklar.",
-    aciklama: "Geç konuşan, az kelime kullanan ya da cümle kurmakta zorlanan çocuklar için online dil ve konuşma terapisi. Dkt. Feyza Şahan, Yatağan / Muğla.",
+    ozet: "Konuşmaya başlamada gecikme yaşayan çocuklarda dil becerilerini destekleyici oyun temelli süreçler.",
+    aciklama: "Konuşmaya geç başlayan ya da cümle kurmakta zorlanan çocuklar için yüz yüze ve online dil ve konuşma terapisi. DKT Feyza Şahan, Muğla.",
     giris: [
-      "Her çocuk kendi hızında konuşur. Ama bazı çocuklarda kelimeler beklenenden geç gelir ya da sayıca az kalır.",
-      "Erken fark etmek çok şey kazandırır. Bu yüzden içinize bir soru düştüyse beklemek yerine bakmayı öneririm; gerek yoksa bunu da açıkça söylerim.",
+      "Her çocuğun dil gelişimi kendi hızında ilerler. Ancak bazı çocuklarda kelimeler beklenenden geç gelir ya da sayıca az kalır.",
+      "Bu dönemde değerlendirme yapılması önemlidir. Bir endişeniz varsa beklemek yerine değerlendirme için başvurmanızı öneririm.",
     ],
-    isaretBaslik: "Hangi durumlarda yazabilirsiniz?",
+    isaretBaslik: "Hangi durumlarda destek alınabilir?",
     isaretler: [
       "18 aylık olduğu hâlde hiç ya da çok az kelime kullanıyor.",
       "2 yaşını geçti ama iki kelimeyi bir araya getirmiyor (“anne gel”, “su ver” gibi).",
@@ -43,15 +43,15 @@ export const alanlar: Alan[] = [
   {
     slug: "artikulasyon-ve-fonolojik-bozukluklar",
     no: "02",
-    ad: "Artikülasyon ve fonolojik bozukluklar",
+    ad: "Artikülasyon ve Fonolojik Bozukluklar",
     kim: ["Çocuk", "Yetişkin"],
-    ozet: "Sesleri atlamak, değiştirmek ya da farklı çıkarmak — ‘kedi’ yerine ‘tedi’ demek gibi.",
-    aciklama: "Sesleri atlama, değiştirme ya da farklı çıkarma güçlükleri için çocuk ve yetişkinlere online konuşma terapisi. Dkt. Feyza Şahan.",
+    ozet: "Seslerin doğru üretilmesi ve ses sistemindeki bozukluklara yönelik kanıta dayalı değerlendirme ve terapi.",
+    aciklama: "Sesleri atlama, değiştirme ya da farklı çıkarma güçlükleri için çocuk ve yetişkinlere yüz yüze ve online konuşma terapisi. DKT Feyza Şahan.",
     giris: [
       "Bazı sesleri doğru çıkarmak zaman alır ve birçok ses hatası yaşla birlikte kendiliğinden düzelir.",
-      "Ama yaşına göre beklenmeyen hatalar sürüyorsa ya da konuşması çevresi tarafından zor anlaşılıyorsa destek almak işe yarar. Aynı şey, yıllardır belirli sesleri farklı çıkaran yetişkinler için de geçerli.",
+      "Ancak çocuğun yaşına göre beklenmeyen hatalar sürüyorsa ya da konuşması çevresi tarafından zor anlaşılıyorsa değerlendirme yapılması önerilir. Yıllardır belirli sesleri farklı çıkaran yetişkinler de terapiden destek alabilir.",
     ],
-    isaretBaslik: "Hangi durumlarda yazabilirsiniz?",
+    isaretBaslik: "Hangi durumlarda destek alınabilir?",
     isaretler: [
       "Belirli sesleri sürekli başka seslerle değiştiriyor (“kedi” yerine “tedi”).",
       "Kelimelerdeki bazı sesleri ya da heceleri atlıyor.",
@@ -68,15 +68,15 @@ export const alanlar: Alan[] = [
   {
     slug: "kekemelik",
     no: "03",
-    ad: "Kekemelik",
+    ad: "Akıcılık Bozuklukları (Kekemelik)",
     kim: ["Çocuk", "Yetişkin"],
-    ozet: "Takılma, uzatma ve blokların yanında, konuşmaya eşlik eden kaygı ve kaçınmalar.",
-    aciklama: "Çocuklarda ve yetişkinlerde kekemelik için online terapi: akıcılık, takılma anları ve konuşma kaygısı. Dkt. Feyza Şahan, Muğla.",
+    ozet: "Kekemelik ve hızlı bozuk konuşma gibi akıcılık sorunlarına yönelik güncel terapi yaklaşımları.",
+    aciklama: "Çocuklarda ve yetişkinlerde kekemelik ve akıcılık bozuklukları için yüz yüze ve online terapi. DKT Feyza Şahan, Muğla.",
     giris: [
-      "Kekemelik konuşmanın akışında tekrarlar, uzatmalar ya da takılmalar olarak görünür. Çoğu zaman beraberinde kaygı ve kaçınma da getirir.",
-      "Amacım yalnızca daha akıcı konuşmak değil; konuşmaktan çekinmemek, söylemek istediğinizi söyleyebilmek.",
+      "Kekemelik, konuşmanın akışında tekrarlar, uzatmalar ya da takılmalar olarak görülür; çoğu zaman konuşma kaygısı ve kaçınma davranışları da buna eşlik eder.",
+      "Terapide amaç yalnızca akıcılığı desteklemek değil; kişinin konuşmaktan çekinmemesi ve söylemek istediğini rahatça ifade edebilmesidir.",
     ],
-    isaretBaslik: "Hangi durumlarda yazabilirsiniz?",
+    isaretBaslik: "Hangi durumlarda destek alınabilir?",
     isaretler: [
       "Ses ya da hece tekrarları oluyor (“b-b-bana”).",
       "Sesleri uzatıyor (“sssu”) ya da sesin hiç çıkmadığı bloklar yaşıyor.",
@@ -93,62 +93,37 @@ export const alanlar: Alan[] = [
   {
     slug: "otizm-spektrumunda-iletisim",
     no: "04",
-    ad: "Otizm spektrumunda iletişim",
+    ad: "Otizm Spektrum Bozukluğu",
     kim: ["Çocuk"],
-    ozet: "Çocuğun kendi iletişim yolunu güçlendirmek: bakış, jest, oyun, kelime — hangisiyle başlıyorsa.",
-    aciklama: "Otizm spektrumundaki çocuklar için online iletişim ve dil terapisi; ortak dikkat, etkileşim ve aile rehberliği. Dkt. Feyza Şahan.",
+    ozet: "Otizm spektrumundaki bireylerde sosyal etkileşim ve iletişim becerilerinin oyun yoluyla desteklenmesi.",
+    aciklama: "Otizm spektrumundaki çocuklar için yüz yüze ve online iletişim ve dil terapisi; ortak dikkat, etkileşim ve aile rehberliği. DKT Feyza Şahan.",
     giris: [
-      "Otizm spektrumundaki her çocuğun iletişimi farklıdır. Amacım çocuğu bir kalıba sokmak değil; zaten kullandığı iletişim yollarını görmek ve onları güçlendirmek.",
+      "Otizm spektrumundaki her çocuğun iletişimi farklıdır. Terapide çocuğun zaten kullandığı iletişim yollarından yola çıkılır ve bu beceriler oyun içinde güçlendirilir.",
     ],
-    isaretBaslik: "Hangi durumlarda yazabilirsiniz?",
+    isaretBaslik: "Hangi durumlarda destek alınabilir?",
     isaretler: [
-      "Göz teması, bir şeyi işaret etme ya da ismine dönme az.",
+      "Göz teması kurma, bir şeyi işaret etme ya da adı söylendiğinde dönme az.",
       "Konuşuyor ama karşılıklı sohbeti sürdürmekte zorlanıyor.",
       "Duyduğu kelimeleri ya da cümleleri tekrar ediyor.",
       "İsteğini anlatamadığında yoğun huzursuzluk yaşıyor.",
-      "Otizm tanısı aldı ve iletişim desteğine ihtiyacı var.",
+      "Otizm tanısı almış ve iletişim desteğine ihtiyaç duyuyor.",
     ],
     calisma: [
       "Çocuğunuzun ilgi alanlarından yola çıkarak ortak dikkat ve karşılıklı etkileşim fırsatları yaratıyorum.",
       "Gerektiğinde resimli kartlar gibi destekleyici iletişim yollarını da sürece katıyoruz.",
       "Evde, çocuğunuzun iletişim girişimlerini fark edip yanıtlamanızı kolaylaştıran yöntemler gösteriyorum.",
     ],
-    not: "Tanı koymak hekimin işidir; ben iletişim ve dil becerileri üzerinde çalışırım. Tanı süreci devam ediyorsa da yazabilirsiniz.",
-  },
-  {
-    slug: "afazi-ve-norojenik-bozukluklar",
-    no: "05",
-    ad: "Afazi ve nörojenik bozukluklar",
-    kim: ["Yetişkin"],
-    ozet: "İnme ya da beyin hasarı sonrası anlama, konuşma, okuma ve yazmada güçlükler.",
-    aciklama: "İnme ve beyin hasarı sonrası afazi ve nörojenik konuşma bozuklukları için evden online terapi. Dkt. Feyza Şahan, Yatağan / Muğla.",
-    giris: [
-      "İnmeden ya da beyin hasarından sonra kişi ne demek istediğini bildiği hâlde kelimeleri bulmakta, konuşulanı anlamakta ya da okuyup yazmakta zorlanabilir.",
-      "Bu süreç hem kişinin kendisi hem de ailesi için yorucudur. Terapi, iletişimi gündelik hayatta yeniden kurmaya odaklanır. Online seanslar da evden çıkmanın zor olduğu dönemlerde süreci kesintisiz sürdürmeyi kolaylaştırır.",
-    ],
-    isaretBaslik: "Hangi durumlarda yazabilirsiniz?",
-    isaretler: [
-      "Ne demek istediğini biliyor ama kelimeyi bulamıyor.",
-      "Kelimeleri karıştırıyor ya da yerine başka kelimeler kullanıyor.",
-      "Uzun ya da hızlı konuşmaları takip etmekte zorlanıyor.",
-      "Okuma ya da yazmada yeni ortaya çıkan güçlükler var.",
-      "Konuşması belirsizleşti; sesi ya da konuşma hızı değişti.",
-    ],
-    calisma: [
-      "Anlama, kelime bulma, okuma ve yazma becerilerini ayrıntılı değerlendirip önceliklere göre plan yapıyoruz.",
-      "İsteklerini söylemek, telefonla konuşmak gibi gündelik hayatta en çok ihtiyaç duyulan durumlara odaklanıyoruz.",
-      "Aileye, iletişimi kolaylaştıran konuşma yolları hakkında rehberlik ediyorum.",
-    ],
+    not: "Tanı, hekim tarafından konur; terapide iletişim ve dil becerileri üzerinde çalışılır. Tanı süreci devam ederken de başvurabilirsiniz.",
   },
   {
     slug: "aile-danismanligi-ve-ev-programlari",
-    no: "06",
-    ad: "Aile danışmanlığı ve ev programları",
+    no: "05",
+    ad: "Aile Danışmanlığı ve Ev Programları",
     kim: ["Aile"],
-    ozet: "Seans dışındaki saatler için: günlük rutinin içine yerleşen, küçük ve uygulanabilir adımlar.",
-    aciklama: "Dil ve konuşma gelişimi için aile danışmanlığı ve kişiye özel ev programları. Online, Türkiye geneli. Dkt. Feyza Şahan.",
+    ozet: "Terapi sürecinin evde desteklenmesi için ailelere yönelik kapsamlı rehberlik ve eğitim süreçleri.",
+    aciklama: "Dil ve konuşma gelişimi için aile danışmanlığı ve kişiye özel ev programları. Muğla'da yüz yüze, Türkiye geneli online. DKT Feyza Şahan.",
     giris: [
-      "Haftada bir seans önemli; ama asıl gelişim seanslar arasındaki günlerde olur. Bu yüzden aileleri sürecin bir parçası olarak görüyorum.",
+      "Seanslar kadar, seanslar arasındaki günlerde evde yapılanlar da önemlidir. Bu yüzden aileleri terapi sürecinin bir parçası olarak görüyorum.",
     ],
     isaretBaslik: "Kimler için?",
     isaretler: [
@@ -160,6 +135,31 @@ export const alanlar: Alan[] = [
       "Çocuğunuza ve ev düzeninize uygun, kısa ve uygulanabilir bir ev programı hazırlıyorum.",
       "Yöntemleri seansta birlikte uyguluyor, nasıl gittiğini bir sonraki görüşmede konuşuyoruz.",
       "Sorularınız için seans sonlarında size ayrıca zaman ayırıyorum.",
+    ],
+  },
+  {
+    slug: "afazi-ve-norojenik-bozukluklar",
+    no: "06",
+    ad: "Afazi ve Nörojenik Bozukluklar",
+    kim: ["Yetişkin"],
+    ozet: "Beyin hasarı sonrası oluşan konuşma ve dil kayıplarında nörolojik temelli rehabilitasyon.",
+    aciklama: "İnme ve beyin hasarı sonrası afazi ve nörojenik konuşma bozuklukları için yüz yüze ve online terapi. DKT Feyza Şahan, Muğla.",
+    giris: [
+      "İnme ya da beyin hasarından sonra kişi, ne demek istediğini bildiği hâlde kelimeleri bulmakta, konuşulanı anlamakta ya da okuyup yazmakta zorlanabilir.",
+      "Terapi, iletişimi gündelik hayatta yeniden kurmaya odaklanır. Evden çıkmanın zor olduğu dönemlerde online seanslar, sürecin aksamadan devam etmesini kolaylaştırır.",
+    ],
+    isaretBaslik: "Hangi durumlarda destek alınabilir?",
+    isaretler: [
+      "Ne demek istediğini biliyor ama kelimeyi bulamıyor.",
+      "Kelimeleri karıştırıyor ya da yerine başka kelimeler kullanıyor.",
+      "Uzun ya da hızlı konuşmaları takip etmekte zorlanıyor.",
+      "Okuma ya da yazmada yeni ortaya çıkan güçlükler var.",
+      "Konuşması belirsizleşti; sesi ya da konuşma hızı değişti.",
+    ],
+    calisma: [
+      "Anlama, kelime bulma, okuma ve yazma becerilerini ayrıntılı değerlendirip önceliklere göre plan yapıyoruz.",
+      "İsteklerini söylemek, telefonla konuşmak gibi gündelik hayatta en çok ihtiyaç duyulan durumlara odaklanıyoruz.",
+      "Aileye, iletişimi kolaylaştıran konuşma yolları hakkında rehberlik ediyorum.",
     ],
   },
 ];
