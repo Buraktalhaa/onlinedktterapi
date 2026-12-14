@@ -22,6 +22,7 @@ export const site = {
   // Gerçek / profesyonel portre gelince bu dosyayı değiştirmek yeterli; çerçeve ve ton aynı kalır.
   foto: "/feyza-sahan-hero.jpeg" as string | null,
   nav: [
+    ["/", "Ana sayfa"],
     ["/calisma-alanlari", "Çalışma alanları"],
     ["/#surec", "Süreç"],
     ["/#online", "Online terapi"],
