@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { YasalMetin } from "@/content/legal";
-import { Ikon, Logo } from "@/components/ui";
+import { UstCubuk } from "@/components/interactive";
 import { Altbilgi } from "@/components/sections";
 
 const sira = (i: number) => String(i + 1).padStart(2, "0");
@@ -8,17 +8,7 @@ const sira = (i: number) => String(i + 1).padStart(2, "0");
 export function MetinSayfasi({ metin: d }: { metin: YasalMetin }) {
   return (
     <>
-      <header className="fs-header">
-        <div className="fs-wrap">
-          <div className="fs-header__bar">
-            <Logo href="/" />
-            <Link className="fs-geri" href="/">
-              <Ikon ad="ok" className="fs-ico--ters" />
-              Ana sayfa
-            </Link>
-          </div>
-        </div>
-      </header>
+      <UstCubuk />
       <main className="fs-sec fs-doc">
         <div className="fs-wrap">
           <div className="fs-grid">

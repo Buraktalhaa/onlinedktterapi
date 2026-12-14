@@ -51,7 +51,8 @@ const jsIsareti = `if("IntersectionObserver" in window)document.documentElement.
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="tr" className={`${serif.variable} ${sans.variable}`} suppressHydrationWarning>
+    // data-scroll-behavior: Next, sayfa geçişlerinde yumuşak kaydırmayı kapatır; yeni sayfa en üstten açılır.
+    <html lang="tr" className={`${serif.variable} ${sans.variable}`} data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: jsIsareti }} />
       </head>

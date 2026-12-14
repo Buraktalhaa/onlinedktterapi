@@ -308,9 +308,6 @@ body { margin: 0; background: var(--kagit); color: var(--murekkep); font-family:
 .fs-footer .fs-hours dd { margin: 0; font-variant-numeric: tabular-nums; }
 
 /* ── yasal metin sayfası ── */
-.fs-geri { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; min-height: 44px; }
-.fs .fs-geri { text-decoration: none; }
-.fs-ico--ters { transform: rotate(180deg); }
 .fs-doc { padding-top: var(--s-6); }
 .fs-doc__toc ol { display: grid; gap: 2px; counter-reset: none; }
 .fs-doc__toc a { display: flex; gap: 10px; align-items: baseline; padding: 6px 0; font-size: 15px; line-height: 21px; text-decoration: none; }
