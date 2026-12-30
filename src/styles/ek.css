@@ -187,3 +187,65 @@
 @media (max-width: 1023px) { .fs-cagri__liste { align-items: center; } }
 /* tablet/telefon: detay sayfasındaki büyük çizim ekranı kaplamasın */
 @media (max-width: 1023px) { .fs-alan-cizim--buyuk { max-width: 440px; max-height: 280px; } }
+
+/* telefonda "yüz yüze ve online" zaten rozetlerde var; üst satır tek satırda kalsın */
+@media (max-width: 1023px) { .fs-kicker__ek { display: none; } }
+
+/* ── telefon girişi: profil kartı. Solda kırpılmamış küçük fotoğraf, sağda unvan ve rozetler;
+      altında başlık, metin ve butonlar. Metin ve fotoğraf blokları display:contents ile tek ızgarada dizilir. ── */
+@media (max-width: 1023px) {
+  .fs-hero { padding: 18px 0 var(--s-6); }
+  .fs-hero--foto .fs-hero__grid { grid-template-columns: clamp(112px, 34vw, 148px) 1fr; column-gap: 18px; row-gap: 14px; align-items: center; }
+  .fs-hero--foto .fs-hero__text, .fs-hero--foto .fs-hero__aside { display: contents; }
+  .fs-hero--foto .fs-hero__foto { grid-column: 1; grid-row: 1 / span 2; width: 100%; justify-self: stretch; align-self: start; transform: rotate(-2deg); }
+  .fs-hero--foto .fs-hero__foto .fs-foto__baski { border-width: 5px 5px 7px; }
+  .fs-hero--foto .fs-hero__foto::before { width: 40px; height: 12px; top: -6px; right: 14%; }
+  .fs-hero--foto .fs-kicker { grid-column: 2; grid-row: 1; align-self: end; font-size: 14px; line-height: 19px; }
+  .fs-hero--foto .fs-hero__meta { grid-column: 2; grid-row: 2; align-self: start; flex-direction: column; align-items: flex-start; gap: 6px; }
+  .fs-hero--foto .fs-display, .fs-hero--foto .fs-lead, .fs-hero--foto .fs-hero__cta { grid-column: 1 / -1; }
+  .fs-hero--foto .fs-display { margin-top: 10px; }
+  .fs-hero--foto .fs-note { display: none; }
+  .fs-hero .fs-lead { font-size: 16px; line-height: 25px; }
+  .fs-hero__cta { gap: 10px; }
+}
+@media (max-width: 1023px) { .fs-hero--foto .fs-hero__meta li { white-space: nowrap; } }
+@media (max-width: 374px) {
+  .fs-hero--foto .fs-hero__grid { grid-template-columns: 100px 1fr; column-gap: 14px; }
+  .fs .fs-hero--foto .fs-hero__meta { font-size: 13px; }
+}
+/* telefon: giriş tam bir ekranı doldursun (üst çubuk 64px). Kalan boşluk öğelerin arasına eşit dağılır;
+   fotoğraf yan sütunda, rozetler taşmayacak genişlikte büyür. Çok uzun ekranlarda en fazla 820px. */
+@media (max-width: 1023px) {
+  .fs-hero--foto { min-height: min(calc(100svh - 64px), 820px); display: flex; flex-direction: column; padding: 14px 0 22px; }
+  .fs-hero--foto > .fs-wrap { flex: 1; display: flex; flex-direction: column; width: 100%; }
+  .fs-hero--foto .fs-hero__grid { flex: 1; grid-template-columns: clamp(112px, min(37vw, 24svh), 168px) minmax(0, 1fr); align-content: center;
+    --rg: clamp(14px, calc((100svh - 600px) / 6), 44px); row-gap: var(--rg); }
+  .fs-hero--foto .fs-hero__meta { margin-top: calc(10px - var(--rg)); }
+  .fs-hero--foto .fs-display { margin-top: 4px; }
+}
+@media (max-width: 639px) and (min-height: 780px) {
+  .fs .fs-hero--foto .fs-lead { font-size: 17px; line-height: 27px; }
+  .fs-hero--foto .fs-hero__cta .fs-btn { min-height: 52px; }
+}
+@media (max-width: 374px) {
+  .fs-hero--foto .fs-hero__grid { grid-template-columns: clamp(100px, min(32vw, 22svh), 130px) minmax(0, 1fr); }
+}
+@media (max-width: 1023px) { .fs-footer__bottom > span a { display: inline-block; padding-block: 11px; } }
+.fs-nowrap { white-space: nowrap; }
+
+/* tablet dikey (640–1023px): aynı profil kartı düzeni, daha büyük fotoğraf ve yazı */
+@media (min-width: 640px) and (max-width: 1023px) {
+  .fs-hero--foto .fs-hero__grid { grid-template-columns: clamp(200px, min(34vw, 27svh), 290px) minmax(0, 1fr); column-gap: 32px; }
+  .fs-hero--foto .fs-hero__foto .fs-foto__baski { border-width: 8px 8px 11px; }
+  .fs-hero--foto .fs-hero__foto::before { width: 64px; height: 18px; top: -9px; }
+  .fs-hero--foto .fs-kicker { font-size: 17px; line-height: 24px; }
+  .fs .fs-hero--foto .fs-hero__meta { font-size: 16px; gap: 10px; }
+  .fs-hero--foto .fs-hero__meta li { padding: 7px 14px 7px 12px; }
+  .fs .fs-hero--foto .fs-lead { font-size: 19px; line-height: 30px; max-width: 62ch; }
+  .fs-hero--foto .fs-hero__cta { justify-content: flex-start; }
+}
+/* yan çevrilmiş telefon: ekran alçak, fotoğraf küçük kalsın */
+@media (max-width: 1023px) and (max-height: 500px) and (orientation: landscape) {
+  .fs-hero--foto { min-height: 0; }
+  .fs-hero--foto .fs-hero__grid { grid-template-columns: 150px minmax(0, 1fr); --rg: 14px; }
+}

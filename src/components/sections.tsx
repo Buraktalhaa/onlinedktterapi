@@ -26,7 +26,7 @@ export function Giris() {
       <div className="fs-wrap">
         <div className="fs-hero__grid">
           <div className="fs-hero__text">
-            <p className="fs-kicker">Muğla dil ve konuşma terapisti · Yüz yüze ve online</p>
+            <p className="fs-kicker"><span>Muğla dil ve konuşma terapisti<span className="fs-kicker__ek"> · Yüz yüze ve online</span></span></p>
             <h1 className="fs-display" id="giris-b">
               Konuşmanın gücünü{" "}
               <span className="fs-wave">
@@ -216,7 +216,7 @@ export function Altbilgi() {
         </div>
         <div className="fs-footer__bottom">
           <span>
-            © {new Date().getFullYear()} {site.ad} · Son güncelleme: {site.sonGuncelleme} · Site sorumlusu: {site.ad},{" "}
+            © {new Date().getFullYear()} {site.ad} · <span className="fs-nowrap">Son güncelleme: {site.sonGuncelleme}</span> · <span className="fs-nowrap">Site sorumlusu: {site.ad},</span>{" "}
             <a href={`mailto:${site.eposta}`}>{site.eposta}</a>
           </span>
           <nav aria-label="Yasal metinler">
