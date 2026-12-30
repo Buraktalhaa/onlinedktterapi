@@ -163,7 +163,7 @@ export function Fotograf({ src, alt, ton = "murekkep", egik = true, oran = "4 / 
     <figure className={cx("fs-foto", `fs-foto--${ton}`, egik && "fs-foto--egik", className)}>
       <div className="fs-foto__baski" style={style}>
         {src ? (
-          <Image src={src} alt={alt} fill sizes={sizes} priority={oncelik} style={{ objectPosition: odak }} />
+          <Image src={src} alt={alt} fill sizes={sizes} preload={oncelik} loading={oncelik ? "eager" : undefined} style={{ objectPosition: odak }} />
         ) : (
           <div className="fs-foto__bos">
             <Isaret boyut={72} />

@@ -23,6 +23,7 @@ export default function Page() {
         />
         <section className="fs-sec fs-sec--koyu" aria-label="Çalışma alanları">
           <div className="fs-wrap">
+            <h2 className="fs-sr">Tüm çalışma alanları</h2>
             <AlanKartlari />
           </div>
         </section>

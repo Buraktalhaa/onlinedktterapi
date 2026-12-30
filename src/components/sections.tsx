@@ -194,7 +194,7 @@ export function Altbilgi() {
             </p>
           </div>
           <div>
-            <h3>İletişim</h3>
+            <h2>İletişim</h2>
             <ul>
               <li><a href={site.telefonHref}>{site.telefon}</a></li>
               <li><a href={`mailto:${site.eposta}`}>{site.eposta}</a></li>
@@ -202,7 +202,7 @@ export function Altbilgi() {
             </ul>
           </div>
           <div>
-            <h3>Çalışma saatleri</h3>
+            <h2>Ulaşılabilir saatler</h2>
             <dl className="fs-hours">
               {site.saatler.map(([gun, saat]) => (
                 <div key={gun}>
@@ -211,6 +211,7 @@ export function Altbilgi() {
                 </div>
               ))}
             </dl>
+            <p className="fs-footer__not">Seans saatleri sizinle birlikte planlanır.</p>
           </div>
         </div>
         <div className="fs-footer__bottom">
@@ -309,7 +310,7 @@ export function OnGorusmeCagri({ id, no, baslik, giris, gece }: CagriProps) {
 export function IletisimKanallari() {
   const kanallar = [
     { ikon: "wa" as const, ad: "WhatsApp", deger: site.telefon, acik: "En hızlısı. Kısa bir mesaj bırakın, uygun olduğum ilk anda dönerim.", href: waLink(), yeniSekme: true, eylem: "WhatsApp'tan yaz", tur: "wa" as const },
-    { ikon: "telefon" as const, ad: "Telefon", deger: site.telefon, acik: "Çalışma saatlerim içinde arayabilirsiniz. Seanstaysam dönüş yaparım.", href: site.telefonHref, eylem: "Ara", tur: "cizgi" as const },
+    { ikon: "telefon" as const, ad: "Telefon", deger: site.telefon, acik: "Her gün 09.00 – 22.00 arasında arayabilirsiniz. Seanstaysam dönüş yaparım.", href: site.telefonHref, eylem: "Ara", tur: "cizgi" as const },
     { ikon: "eposta" as const, ad: "E-posta", deger: site.eposta, acik: "Uzun anlatmak isterseniz e-posta daha rahat olabilir.", href: `mailto:${site.eposta}`, eylem: "E-posta gönder", tur: "cizgi" as const },
   ];
   return (
@@ -329,13 +330,13 @@ export function IletisimKanallari() {
         <div className="fs-kanal-bilgi fs-rv">
           <span className="fs-kanal-bilgi__ikon"><Ikon ad="saat" /></span>
           <div>
-            <h3 className="fs-kanal-bilgi__baslik">Çalışma saatleri</h3>
+            <h3 className="fs-kanal-bilgi__baslik">Ulaşılabilir saatler</h3>
             {site.saatler.map(([gun, saat]) => (
               <p key={gun} className="fs-kanal-bilgi__saat">
                 {gun} <b>{saat}</b>
               </p>
             ))}
-            <p className="fs-kanal-bilgi__metin">Seanstaysam mesajınıza ilk boş anımda dönerim.</p>
+            <p className="fs-kanal-bilgi__metin">Seans saatlerini sizinle birlikte planlıyoruz. Seanstaysam mesajınıza ilk boş anımda dönerim.</p>
           </div>
         </div>
         <div className="fs-kanal-bilgi fs-rv">

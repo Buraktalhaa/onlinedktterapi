@@ -253,7 +253,7 @@ body { margin: 0; background: var(--kagit); color: var(--murekkep); font-family:
 .fs-footer__sig { display: grid; gap: 14px; max-width: 34ch; }
 .fs-footer__sig .fs-logo__ad { color: var(--kagit); font-size: 24px; line-height: 28px; }
 .fs-footer__sig p { color: var(--kagit-soluk); }
-.fs-footer h3 { font-family: var(--font-serif); font-weight: 400; font-size: 17px; line-height: 22px; color: var(--hardal); margin-bottom: 10px; }
+.fs-footer h2 { font-family: var(--font-serif); font-weight: 400; font-size: 17px; line-height: 22px; color: var(--hardal); margin-bottom: 10px; }
 .fs-footer dl, .fs-footer ul { display: grid; gap: 6px; color: var(--kagit-soluk); }
 .fs-footer dt { color: var(--kagit-soluk); font-size: 14px; line-height: 18px; }
 .fs-footer dd { color: var(--kagit); margin-bottom: 8px; }

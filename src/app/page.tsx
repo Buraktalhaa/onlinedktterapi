@@ -26,7 +26,7 @@ const isletmeSchema = {
     { "@type": "Country", name: "Türkiye" },
   ],
   openingHoursSpecification: [
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "09:00", closes: "20:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "09:00", closes: "22:00" },
   ],
   knowsAbout: alanlar.map((a) => a.ad),
   sameAs: [site.instagramHref],
@@ -66,7 +66,7 @@ export default function HomePage() {
           id="iletisim"
           no="06"
           baslik="Terapi için ilk adımı atın"
-          giris="Ön görüşme için WhatsApp'tan, telefonla ya da e-postayla yazın; size çalışma saatlerim içinde dönüş yapayım."
+          giris="Ön görüşme için WhatsApp'tan, telefonla ya da e-postayla yazın; size en kısa sürede dönüş yapayım."
         />
       </main>
       <Altbilgi />

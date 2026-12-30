@@ -19,7 +19,7 @@ export default function Page() {
           yol={[{ href: "/", ad: "Ana sayfa" }, { ad: "İletişim" }]}
           kicker="Muğla'da yüz yüze · Türkiye geneli online"
           baslik="Ön görüşme için yazın"
-          giris="WhatsApp'tan, telefonla ya da e-postayla ulaşın; size çalışma saatlerim içinde dönüş yapayım. Muğla'dan da, Türkiye'nin başka bir şehrinden de yazabilirsiniz."
+          giris="WhatsApp'tan, telefonla ya da e-postayla ulaşın; size en kısa sürede dönüş yapayım. Muğla'dan da, Türkiye'nin başka bir şehrinden de yazabilirsiniz."
           yan={<NotKarti />}
         />
         <Bolum
