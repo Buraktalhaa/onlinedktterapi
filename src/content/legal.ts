@@ -8,7 +8,7 @@ export type YasalMetin = {
   bolumler: { id: string; b: string; p?: string[]; l?: string[] }[];
 };
 
-const guncelleme = "14 Aralık 2026";
+const guncelleme = "26 Aralık 2026";
 
 export const kvkk: YasalMetin = {
   baslik: "KVKK Aydınlatma Metni",
@@ -56,12 +56,14 @@ export const kvkk: YasalMetin = {
       l: [
         "WhatsApp (Meta Platforms) — WhatsApp mesajları",
         "Google (Gmail) — e-posta yazışmaları",
+        "Online seanslarda kullanılan görüntülü görüşme uygulaması (ör. Google Meet, Zoom ya da WhatsApp görüntülü arama) — uygulama her danışanla birlikte belirlenir",
       ],
     },
     {
       id: "yurt-disina-aktarim", b: "Yurt dışına aktarım",
       p: [
         "WhatsApp ya da e-postayla yazdığınızda mesajınız bu hizmetlerin yurt dışındaki altyapısı üzerinden iletilir. Bu aktarım, talebiniz üzerine ön görüşmenin planlanması (sözleşme öncesi tedbir) için zorunlu olduğundan KVKK m.9/6-b kapsamında arızi olarak gerçekleşir.",
+        "Online seanslarda görüntü ve ses, seçtiğimiz görüntülü görüşme uygulamasının yurt dışındaki altyapısı üzerinden iletilebilir. Bu aktarım, talep ettiğiniz terapi hizmetinin online olarak sunulabilmesi için zorunlu olduğundan yine KVKK m.9/6-b kapsamındadır. Bunu istemiyorsanız seanslarımızı yüz yüze planlayabiliriz.",
         "Verilerinizin yurt dışı altyapı üzerinden iletilmesini istemiyorsanız beni telefonla arayabilirsiniz.",
       ],
     },

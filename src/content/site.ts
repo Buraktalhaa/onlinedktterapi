@@ -15,9 +15,9 @@ export const site = {
   instagramHref: "https://www.instagram.com/mugla.dilkonusma/",
   konum: "Muğla",
   // Yönetmelik m.5/1-ı: sitede son güncelleme tarihi ve site sorumlusunun iletişim bilgisi bulunmalı.
-  sonGuncelleme: "15 Aralık 2026",
+  sonGuncelleme: "26 Aralık 2026",
   saatler: [
-    ["Her gün", "09.00 – 20.00"],
+    ["Her gün", "09.00 – 22.00"],
   ] as const,
   foto: "/feyza-sahan.jpeg" as string | null,
   nav: [
@@ -51,7 +51,7 @@ export const site = {
       {
         ad: "Çocukluk dönemi",
         rozet: "Gelişim odaklı",
-        acik: "2-12 yaş arası çocuklarda oyun temelli, merak uyandıran ve eğlenceli seanslarla dil gelişimini destekliyorum.",
+        acik: "2 yaş ve üzeri çocuklarda oyun temelli, merak uyandıran ve eğlenceli seanslarla dil gelişimini destekliyorum.",
       },
       {
         ad: "Gençlik ve ergenlik",
@@ -80,11 +80,11 @@ export const site = {
     },
     {
       s: "Hangi yaş gruplarıyla çalışıyorsunuz?",
-      c: "Hem çocuklarla (2 yaş ve üzeri) hem de yetişkinlerle çalışıyorum. Her yaş grubuna özel terapi programları ve materyaller hazırlıyorum. Erken çocukluk döneminden yetişkinliğe kadar tüm yaş gruplarında dil ve konuşma bozukluklarına yönelik destek veriyorum.",
+      c: "2 yaş ve üzeri her yaştan danışanla, çocuklarla da yetişkinlerle de çalışıyorum. Her yaş grubuna özel terapi programları ve materyaller hazırlıyorum.",
     },
     {
       s: "Bir seans ne kadar sürer?",
-      c: "Standart terapi seansları 40 dakika sürmektedir. Danışanın yaşı ve ihtiyaçlarına göre seans süreleri özelleştirilebilir. İlk değerlendirme seansı genellikle 60 dakika olarak planlanır.",
+      c: "İlk değerlendirme seansı da terapi seansları da 40 dakika sürer. Seans saatlerini sizinle birlikte planlıyoruz.",
     },
     {
       s: "Ne kadar sürede ilerleme görülür?",
